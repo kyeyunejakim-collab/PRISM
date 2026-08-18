@@ -1,0 +1,492 @@
+{
+  "research_status": "experimental",
+  "milestone": "M11",
+  "hypothesis": "An empirical estimate of the value of information can decide when PRISM metareasoning is worth paying for.",
+  "train_n": 25,
+  "heldout_n": 25,
+  "rows": [
+    {
+      "index": 25,
+      "instance": "grid_24x24_p0.20_heterogeneous_zero_s2705",
+      "action": "think",
+      "chosen": "A*",
+      "best": "A*",
+      "expanded": 451,
+      "oracle_best_expanded": 451.0,
+      "regret": 0.0,
+      "elapsed_s": 0.0010594119999609575,
+      "oracle_best_time": 0.0011424659999761388,
+      "decision": {
+        "action": "think",
+        "policy": "A*",
+        "net_voi": 22.854552767555557,
+        "meta_cost_est": 0.0010027879999938705,
+        "expected_gain": 22.85555555555555
+      }
+    },
+    {
+      "index": 26,
+      "instance": "grid_24x24_p0.20_heterogeneous_zero_s2706",
+      "action": "think",
+      "chosen": "A*",
+      "best": "A*",
+      "expanded": 466,
+      "oracle_best_expanded": 466.0,
+      "regret": 0.0,
+      "elapsed_s": 0.001133642000013424,
+      "oracle_best_time": 0.0011990699999842036,
+      "decision": {
+        "action": "think",
+        "policy": "A*",
+        "net_voi": 23.52677498977778,
+        "meta_cost_est": 0.0010027879999938705,
+        "expected_gain": 23.527777777777775
+      }
+    },
+    {
+      "index": 27,
+      "instance": "grid_24x24_p0.20_heterogeneous_zero_s2707",
+      "action": "think",
+      "chosen": "A*",
+      "best": "A*",
+      "expanded": 457,
+      "oracle_best_expanded": 457.0,
+      "regret": 0.0,
+      "elapsed_s": 0.0014913929999806896,
+      "oracle_best_time": 0.0009916519999819684,
+      "decision": {
+        "action": "think",
+        "policy": "A*",
+        "net_voi": 17.110140630111076,
+        "meta_cost_est": 0.0009704810000243924,
+        "expected_gain": 17.1111111111111
+      }
+    },
+    {
+      "index": 28,
+      "instance": "grid_24x24_p0.20_heterogeneous_zero_s2708",
+      "action": "think",
+      "chosen": "A*",
+      "best": "A*",
+      "expanded": 464,
+      "oracle_best_expanded": 464.0,
+      "regret": 0.0,
+      "elapsed_s": 0.001403352000011182,
+      "oracle_best_time": 0.0010433080000211703,
+      "decision": {
+        "action": "think",
+        "policy": "A*",
+        "net_voi": 24.810108323111105,
+        "meta_cost_est": 0.0010027879999938705,
+        "expected_gain": 24.8111111111111
+      }
+    },
+    {
+      "index": 29,
+      "instance": "grid_24x24_p0.20_heterogeneous_zero_s2709",
+      "action": "think",
+      "chosen": "A*",
+      "best": "A*",
+      "expanded": 473,
+      "oracle_best_expanded": 473.0,
+      "regret": 0.0,
+      "elapsed_s": 0.0011916180000071108,
+      "oracle_best_time": 0.001104207999958362,
+      "decision": {
+        "action": "think",
+        "policy": "A*",
+        "net_voi": 18.33233054533333,
+        "meta_cost_est": 0.0010027879999938705,
+        "expected_gain": 18.333333333333325
+      }
+    },
+    {
+      "index": 30,
+      "instance": "grid_24x24_p0.20_unit_manhattan_s4700",
+      "action": "think",
+      "chosen": "Greedy",
+      "best": "Greedy",
+      "expanded": 55,
+      "oracle_best_expanded": 55.0,
+      "regret": 0.0,
+      "elapsed_s": 0.0004040000000031796,
+      "oracle_best_time": 0.0001083509999943999,
+      "decision": {
+        "action": "think",
+        "policy": "Greedy",
+        "net_voi": 67.83253041133334,
+        "meta_cost_est": 0.0008029219999912129,
+        "expected_gain": 67.83333333333333
+      }
+    },
+    {
+      "index": 31,
+      "instance": "grid_24x24_p0.20_unit_manhattan_s4701",
+      "action": "think",
+      "chosen": "Greedy",
+      "best": "Greedy",
+      "expanded": 53,
+      "oracle_best_expanded": 53.0,
+      "regret": 0.0,
+      "elapsed_s": 0.0006929190000164454,
+      "oracle_best_time": 0.00010155100000019956,
+      "decision": {
+        "action": "think",
+        "policy": "Greedy",
+        "net_voi": 65.20474129755556,
+        "meta_cost_est": 0.0008142579999912414,
+        "expected_gain": 65.20555555555555
+      }
+    },
+    {
+      "index": 32,
+      "instance": "grid_24x24_p0.20_unit_manhattan_s4702",
+      "action": "think",
+      "chosen": "Greedy",
+      "best": "Greedy",
+      "expanded": 62,
+      "oracle_best_expanded": 62.0,
+      "regret": 0.0,
+      "elapsed_s": 0.00040201599995270954,
+      "oracle_best_time": 0.00011533200000712895,
+      "decision": {
+        "action": "think",
+        "policy": "Greedy",
+        "net_voi": 71.31586374466669,
+        "meta_cost_est": 0.0008029219999912129,
+        "expected_gain": 71.31666666666668
+      }
+    },
+    {
+      "index": 33,
+      "instance": "grid_24x24_p0.20_unit_manhattan_s4703",
+      "action": "think",
+      "chosen": "Greedy",
+      "best": "Greedy",
+      "expanded": 47,
+      "oracle_best_expanded": 47.0,
+      "regret": 0.0,
+      "elapsed_s": 0.0003720020000059776,
+      "oracle_best_time": 8.423500003118534e-05,
+      "decision": {
+        "action": "think",
+        "policy": "Greedy",
+        "net_voi": 67.83253041133334,
+        "meta_cost_est": 0.0008029219999912129,
+        "expected_gain": 67.83333333333333
+      }
+    },
+    {
+      "index": 34,
+      "instance": "grid_24x24_p0.20_unit_manhattan_s4704",
+      "action": "think",
+      "chosen": "Greedy",
+      "best": "Greedy",
+      "expanded": 51,
+      "oracle_best_expanded": 51.0,
+      "regret": 0.0,
+      "elapsed_s": 0.0003573399999936555,
+      "oracle_best_time": 9.100500000158718e-05,
+      "decision": {
+        "action": "think",
+        "policy": "Greedy",
+        "net_voi": 65.20474129755556,
+        "meta_cost_est": 0.0008142579999912414,
+        "expected_gain": 65.20555555555555
+      }
+    },
+    {
+      "index": 35,
+      "instance": "grid_24x24_p0.20_unit_manhattan_s4705",
+      "action": "think",
+      "chosen": "Greedy",
+      "best": "Greedy",
+      "expanded": 49,
+      "oracle_best_expanded": 49.0,
+      "regret": 0.0,
+      "elapsed_s": 0.0003751259999944523,
+      "oracle_best_time": 9.070400000155132e-05,
+      "decision": {
+        "action": "think",
+        "policy": "Greedy",
+        "net_voi": 67.83253041133334,
+        "meta_cost_est": 0.0008029219999912129,
+        "expected_gain": 67.83333333333333
+      }
+    },
+    {
+      "index": 36,
+      "instance": "grid_24x24_p0.20_unit_manhattan_s4706",
+      "action": "think",
+      "chosen": "Greedy",
+      "best": "Greedy",
+      "expanded": 58,
+      "oracle_best_expanded": 58.0,
+      "regret": 0.0,
+      "elapsed_s": 0.00046024300002045493,
+      "oracle_best_time": 0.00010848099998383987,
+      "decision": {
+        "action": "think",
+        "policy": "Greedy",
+        "net_voi": 65.20474129755556,
+        "meta_cost_est": 0.0008142579999912414,
+        "expected_gain": 65.20555555555555
+      }
+    },
+    {
+      "index": 37,
+      "instance": "grid_24x24_p0.20_unit_manhattan_s4707",
+      "action": "think",
+      "chosen": "Greedy",
+      "best": "Greedy",
+      "expanded": 50,
+      "oracle_best_expanded": 50.0,
+      "regret": 0.0,
+      "elapsed_s": 0.00036846699998704935,
+      "oracle_best_time": 9.109499995929582e-05,
+      "decision": {
+        "action": "think",
+        "policy": "Greedy",
+        "net_voi": 65.20474129755556,
+        "meta_cost_est": 0.0008142579999912414,
+        "expected_gain": 65.20555555555555
+      }
+    },
+    {
+      "index": 38,
+      "instance": "grid_24x24_p0.20_unit_manhattan_s4708",
+      "action": "think",
+      "chosen": "Greedy",
+      "best": "Greedy",
+      "expanded": 47,
+      "oracle_best_expanded": 47.0,
+      "regret": 0.0,
+      "elapsed_s": 0.0003547969999999623,
+      "oracle_best_time": 8.364400002847105e-05,
+      "decision": {
+        "action": "think",
+        "policy": "Greedy",
+        "net_voi": 67.83253041133334,
+        "meta_cost_est": 0.0008029219999912129,
+        "expected_gain": 67.83333333333333
+      }
+    },
+    {
+      "index": 39,
+      "instance": "grid_24x24_p0.20_unit_manhattan_s4709",
+      "action": "think",
+      "chosen": "Greedy",
+      "best": "Greedy",
+      "expanded": 66,
+      "oracle_best_expanded": 66.0,
+      "regret": 0.0,
+      "elapsed_s": 0.0003946059999861973,
+      "oracle_best_time": 0.00012292200000274534,
+      "decision": {
+        "action": "think",
+        "policy": "Greedy",
+        "net_voi": 67.83253041133334,
+        "meta_cost_est": 0.0008029219999912129,
+        "expected_gain": 67.83333333333333
+      }
+    },
+    {
+      "index": 40,
+      "instance": "grid_24x24_p0.20_unit_zero_s5700",
+      "action": "think",
+      "chosen": "Greedy",
+      "best": "DFS",
+      "expanded": 471,
+      "oracle_best_expanded": 260.0,
+      "regret": 211.0,
+      "elapsed_s": 0.0009215579999590773,
+      "oracle_best_time": 0.00019609099996387158,
+      "decision": {
+        "action": "think",
+        "policy": "Greedy",
+        "net_voi": 70.88808596688892,
+        "meta_cost_est": 0.0008029219999912129,
+        "expected_gain": 70.88888888888891
+      }
+    },
+    {
+      "index": 41,
+      "instance": "grid_24x24_p0.20_unit_zero_s5701",
+      "action": "think",
+      "chosen": "Greedy",
+      "best": "DFS",
+      "expanded": 480,
+      "oracle_best_expanded": 283.0,
+      "regret": 197.0,
+      "elapsed_s": 0.0009134460000268518,
+      "oracle_best_time": 0.00021436800000174117,
+      "decision": {
+        "action": "think",
+        "policy": "Greedy",
+        "net_voi": 65.20474129755556,
+        "meta_cost_est": 0.0008142579999912414,
+        "expected_gain": 65.20555555555555
+      }
+    },
+    {
+      "index": 42,
+      "instance": "grid_24x24_p0.20_unit_zero_s5702",
+      "action": "think",
+      "chosen": "Greedy",
+      "best": "DFS",
+      "expanded": 460,
+      "oracle_best_expanded": 354.0,
+      "regret": 106.0,
+      "elapsed_s": 0.0008916030000136743,
+      "oracle_best_time": 0.0003402849999929458,
+      "decision": {
+        "action": "think",
+        "policy": "Greedy",
+        "net_voi": 67.83253041133334,
+        "meta_cost_est": 0.0008029219999912129,
+        "expected_gain": 67.83333333333333
+      }
+    },
+    {
+      "index": 43,
+      "instance": "grid_24x24_p0.20_unit_zero_s5703",
+      "action": "think",
+      "chosen": "Greedy",
+      "best": "DFS",
+      "expanded": 481,
+      "oracle_best_expanded": 191.0,
+      "regret": 290.0,
+      "elapsed_s": 0.0009154279999847859,
+      "oracle_best_time": 0.00017498999994813857,
+      "decision": {
+        "action": "think",
+        "policy": "Greedy",
+        "net_voi": 65.20474129755556,
+        "meta_cost_est": 0.0008142579999912414,
+        "expected_gain": 65.20555555555555
+      }
+    },
+    {
+      "index": 44,
+      "instance": "grid_24x24_p0.20_unit_zero_s5704",
+      "action": "think",
+      "chosen": "Greedy",
+      "best": "DFS",
+      "expanded": 452,
+      "oracle_best_expanded": 147.0,
+      "regret": 305.0,
+      "elapsed_s": 0.0008662459999868588,
+      "oracle_best_time": 0.00039107999998577725,
+      "decision": {
+        "action": "think",
+        "policy": "Greedy",
+        "net_voi": 67.83253041133334,
+        "meta_cost_est": 0.0008029219999912129,
+        "expected_gain": 67.83333333333333
+      }
+    },
+    {
+      "index": 45,
+      "instance": "grid_24x24_p0.20_unit_zero_s5705",
+      "action": "think",
+      "chosen": "Greedy",
+      "best": "DFS",
+      "expanded": 478,
+      "oracle_best_expanded": 267.0,
+      "regret": 211.0,
+      "elapsed_s": 0.0009296800000129224,
+      "oracle_best_time": 0.00021590000000060172,
+      "decision": {
+        "action": "think",
+        "policy": "Greedy",
+        "net_voi": 65.20474129755556,
+        "meta_cost_est": 0.0008142579999912414,
+        "expected_gain": 65.20555555555555
+      }
+    },
+    {
+      "index": 46,
+      "instance": "grid_24x24_p0.20_unit_zero_s5706",
+      "action": "think",
+      "chosen": "Greedy",
+      "best": "DFS",
+      "expanded": 476,
+      "oracle_best_expanded": 144.0,
+      "regret": 332.0,
+      "elapsed_s": 0.0009250230000361626,
+      "oracle_best_time": 0.00013942700002189667,
+      "decision": {
+        "action": "think",
+        "policy": "Greedy",
+        "net_voi": 71.31586374466669,
+        "meta_cost_est": 0.0008029219999912129,
+        "expected_gain": 71.31666666666668
+      }
+    },
+    {
+      "index": 47,
+      "instance": "grid_24x24_p0.20_unit_zero_s5707",
+      "action": "think",
+      "chosen": "Greedy",
+      "best": "DFS",
+      "expanded": 472,
+      "oracle_best_expanded": 219.0,
+      "regret": 253.0,
+      "elapsed_s": 0.0008847330000207876,
+      "oracle_best_time": 0.00019863500000383283,
+      "decision": {
+        "action": "think",
+        "policy": "Greedy",
+        "net_voi": 65.20474129755556,
+        "meta_cost_est": 0.0008142579999912414,
+        "expected_gain": 65.20555555555555
+      }
+    },
+    {
+      "index": 48,
+      "instance": "grid_24x24_p0.20_unit_zero_s5708",
+      "action": "think",
+      "chosen": "Greedy",
+      "best": "DFS",
+      "expanded": 470,
+      "oracle_best_expanded": 224.0,
+      "regret": 246.0,
+      "elapsed_s": 0.0009015570000201478,
+      "oracle_best_time": 0.0001718249999953514,
+      "decision": {
+        "action": "think",
+        "policy": "Greedy",
+        "net_voi": 65.20474129755556,
+        "meta_cost_est": 0.0008142579999912414,
+        "expected_gain": 65.20555555555555
+      }
+    },
+    {
+      "index": 49,
+      "instance": "grid_24x24_p0.20_unit_zero_s5709",
+      "action": "think",
+      "chosen": "Greedy",
+      "best": "DFS",
+      "expanded": 461,
+      "oracle_best_expanded": 116.0,
+      "regret": 345.0,
+      "elapsed_s": 0.0009152879999874131,
+      "oracle_best_time": 0.00011787500000082218,
+      "decision": {
+        "action": "think",
+        "policy": "Greedy",
+        "net_voi": 70.88808596688892,
+        "meta_cost_est": 0.0008029219999912129,
+        "expected_gain": 70.88888888888891
+      }
+    }
+  ],
+  "summary": {
+    "think_rate": 1,
+    "mean_regret": 99.84,
+    "mean_elapsed_s": 0.0007810197999992851,
+    "mean_oracle_best_time": 0.0003455399999938891,
+    "zero_regret_rate": 0.6
+  },
+  "integrity_note": "The counterfactual bank is trained only on the first half of the deterministic stream. Held-out instances are never added to the bank. The oracle is used only for post-hoc evaluation."
+}

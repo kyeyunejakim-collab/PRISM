@@ -1,0 +1,6199 @@
+{
+  "research_status": "experimental",
+  "milestone": "M7",
+  "config": {
+    "instances_per_family": 20,
+    "seed": 42,
+    "quantum": 32,
+    "switch_penalty_expansions": 16,
+    "objective": "first_solution",
+    "policies": [
+      "DFS",
+      "BFS",
+      "Greedy"
+    ],
+    "feedback": "online trajectory only"
+  },
+  "rows": [
+    {
+      "index": 0,
+      "instance": "grid_24x24_p0.20_unit_manhattan_s4051",
+      "initial": "DFS",
+      "selected": "DFS",
+      "found": true,
+      "expanded": 258,
+      "switches": 0,
+      "switch_cost_expansions": 0,
+      "effective_expanded": 258,
+      "decision_count": 7,
+      "decision_overhead_s": 0.0005476339999859192,
+      "oracle_best_policy": "Greedy",
+      "oracle_best_expanded": 47,
+      "static_initial_expanded": 259,
+      "regret_vs_oracle": 211,
+      "regret_vs_static_initial": -1,
+      "trajectory": [
+        {
+          "active": "DFS",
+          "expanded_total": 32,
+          "active_expanded": 32,
+          "progress": 0.3695652173913043,
+          "frontier": 35
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 64,
+          "active_expanded": 64,
+          "progress": 0.7391304347826086,
+          "frontier": 64
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 96,
+          "active_expanded": 96,
+          "progress": 0.9130434782608695,
+          "frontier": 99
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 128,
+          "active_expanded": 128,
+          "progress": 0.9130434782608695,
+          "frontier": 125
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.08695652173913043
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.17391304347826086
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 160,
+          "active_expanded": 160,
+          "progress": 0.9130434782608695,
+          "frontier": 145
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.13043478260869565
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.34782608695652173
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 192,
+          "active_expanded": 192,
+          "progress": 0.9130434782608695,
+          "frontier": 145
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.17391304347826086
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.5217391304347826
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 224,
+          "active_expanded": 224,
+          "progress": 0.9130434782608695,
+          "frontier": 145
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.1956521739130435
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.6956521739130435
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 256,
+          "active_expanded": 256,
+          "progress": 0.9782608695652174,
+          "frontier": 145
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 258,
+          "active_expanded": 258,
+          "progress": 0.9565217391304348,
+          "frontier": 145
+        }
+      ],
+      "reason": [
+        "goal reached by DFS after 258 expansions"
+      ]
+    },
+    {
+      "index": 1,
+      "instance": "grid_24x24_p0.20_unit_manhattan_s4045",
+      "initial": "BFS",
+      "selected": "BFS",
+      "found": true,
+      "expanded": 468,
+      "switches": 0,
+      "switch_cost_expansions": 0,
+      "effective_expanded": 468,
+      "decision_count": 13,
+      "decision_overhead_s": 0.0005802620000849856,
+      "oracle_best_policy": "Greedy",
+      "oracle_best_expanded": 48,
+      "static_initial_expanded": 468,
+      "regret_vs_oracle": 420,
+      "regret_vs_static_initial": 0,
+      "trajectory": [
+        {
+          "active": "BFS",
+          "expanded_total": 32,
+          "active_expanded": 32,
+          "progress": 0.2608695652173913,
+          "frontier": 10
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 64,
+          "active_expanded": 64,
+          "progress": 0.32608695652173914,
+          "frontier": 16
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.17391304347826086
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 96,
+          "active_expanded": 96,
+          "progress": 0.391304347826087,
+          "frontier": 17
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.34782608695652173
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 128,
+          "active_expanded": 128,
+          "progress": 0.43478260869565216,
+          "frontier": 18
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.5217391304347826
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 160,
+          "active_expanded": 160,
+          "progress": 0.4782608695652174,
+          "frontier": 20
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.6739130434782609
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 192,
+          "active_expanded": 192,
+          "progress": 0.5217391304347826,
+          "frontier": 20
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.8478260869565217
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 224,
+          "active_expanded": 224,
+          "progress": 0.5652173913043478,
+          "frontier": 20
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.9565217391304348
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 256,
+          "active_expanded": 256,
+          "progress": 0.6086956521739131,
+          "frontier": 20
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 288,
+          "active_expanded": 288,
+          "progress": 0.6521739130434783,
+          "frontier": 21
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 320,
+          "active_expanded": 320,
+          "progress": 0.6739130434782609,
+          "frontier": 21
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 352,
+          "active_expanded": 352,
+          "progress": 0.717391304347826,
+          "frontier": 21
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 384,
+          "active_expanded": 384,
+          "progress": 0.7608695652173914,
+          "frontier": 21
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 416,
+          "active_expanded": 416,
+          "progress": 0.8260869565217391,
+          "frontier": 21
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 448,
+          "active_expanded": 448,
+          "progress": 0.9130434782608695,
+          "frontier": 21
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 468,
+          "active_expanded": 468,
+          "progress": 1.0,
+          "frontier": 21
+        }
+      ],
+      "reason": [
+        "goal reached by BFS after 468 expansions"
+      ]
+    },
+    {
+      "index": 2,
+      "instance": "grid_24x24_p0.20_unit_manhattan_s4052",
+      "initial": "DFS",
+      "selected": "DFS",
+      "found": true,
+      "expanded": 128,
+      "switches": 0,
+      "switch_cost_expansions": 0,
+      "effective_expanded": 128,
+      "decision_count": 2,
+      "decision_overhead_s": 0.00029815300013069646,
+      "oracle_best_policy": "Greedy",
+      "oracle_best_expanded": 47,
+      "static_initial_expanded": 129,
+      "regret_vs_oracle": 81,
+      "regret_vs_static_initial": -1,
+      "trajectory": [
+        {
+          "active": "DFS",
+          "expanded_total": 32,
+          "active_expanded": 32,
+          "progress": 0.6739130434782609,
+          "frontier": 29
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 64,
+          "active_expanded": 64,
+          "progress": 0.6739130434782609,
+          "frontier": 67
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.08695652173913043
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.17391304347826086
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 96,
+          "active_expanded": 96,
+          "progress": 0.9130434782608695,
+          "frontier": 98
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 128,
+          "active_expanded": 128,
+          "progress": 0.9565217391304348,
+          "frontier": 129
+        }
+      ],
+      "reason": [
+        "goal reached by DFS after 128 expansions"
+      ]
+    },
+    {
+      "index": 3,
+      "instance": "grid_24x24_p0.20_unit_zero_s5058",
+      "initial": "BFS",
+      "selected": "BFS",
+      "found": true,
+      "expanded": 477,
+      "switches": 0,
+      "switch_cost_expansions": 0,
+      "effective_expanded": 477,
+      "decision_count": 13,
+      "decision_overhead_s": 0.0005734309997933451,
+      "oracle_best_policy": "DFS",
+      "oracle_best_expanded": 135,
+      "static_initial_expanded": 477,
+      "regret_vs_oracle": 342,
+      "regret_vs_static_initial": 0,
+      "trajectory": [
+        {
+          "active": "BFS",
+          "expanded_total": 32,
+          "active_expanded": 32,
+          "progress": 1.0,
+          "frontier": 10
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 64,
+          "active_expanded": 64,
+          "progress": 1.0,
+          "frontier": 12
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 96,
+          "active_expanded": 96,
+          "progress": 1.0,
+          "frontier": 15
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 128,
+          "active_expanded": 128,
+          "progress": 1.0,
+          "frontier": 15
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 160,
+          "active_expanded": 160,
+          "progress": 1.0,
+          "frontier": 19
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 192,
+          "active_expanded": 192,
+          "progress": 1.0,
+          "frontier": 21
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 224,
+          "active_expanded": 224,
+          "progress": 1.0,
+          "frontier": 21
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 256,
+          "active_expanded": 256,
+          "progress": 1.0,
+          "frontier": 21
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 288,
+          "active_expanded": 288,
+          "progress": 1.0,
+          "frontier": 22
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 320,
+          "active_expanded": 320,
+          "progress": 1.0,
+          "frontier": 22
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 352,
+          "active_expanded": 352,
+          "progress": 1.0,
+          "frontier": 22
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 384,
+          "active_expanded": 384,
+          "progress": 1.0,
+          "frontier": 22
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 416,
+          "active_expanded": 416,
+          "progress": 1.0,
+          "frontier": 22
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 448,
+          "active_expanded": 448,
+          "progress": 1.0,
+          "frontier": 22
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 477,
+          "active_expanded": 477,
+          "progress": 1.0,
+          "frontier": 22
+        }
+      ],
+      "reason": [
+        "goal reached by BFS after 477 expansions"
+      ]
+    },
+    {
+      "index": 4,
+      "instance": "grid_24x24_p0.20_unit_zero_s5047",
+      "initial": "DFS",
+      "selected": "DFS",
+      "found": true,
+      "expanded": 155,
+      "switches": 0,
+      "switch_cost_expansions": 0,
+      "effective_expanded": 155,
+      "decision_count": 3,
+      "decision_overhead_s": 0.00026540399994701147,
+      "oracle_best_policy": "DFS",
+      "oracle_best_expanded": 156,
+      "static_initial_expanded": 156,
+      "regret_vs_oracle": -1,
+      "regret_vs_static_initial": -1,
+      "trajectory": [
+        {
+          "active": "DFS",
+          "expanded_total": 32,
+          "active_expanded": 32,
+          "progress": 1.0,
+          "frontier": 35
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 64,
+          "active_expanded": 64,
+          "progress": 1.0,
+          "frontier": 63
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 96,
+          "active_expanded": 96,
+          "progress": 1.0,
+          "frontier": 94
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 128,
+          "active_expanded": 128,
+          "progress": 1.0,
+          "frontier": 126
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 155,
+          "active_expanded": 155,
+          "progress": 1.0,
+          "frontier": 142
+        }
+      ],
+      "reason": [
+        "goal reached by DFS after 155 expansions"
+      ]
+    },
+    {
+      "index": 5,
+      "instance": "grid_24x24_p0.20_unit_zero_s5046",
+      "initial": "BFS",
+      "selected": "BFS",
+      "found": true,
+      "expanded": 477,
+      "switches": 0,
+      "switch_cost_expansions": 0,
+      "effective_expanded": 477,
+      "decision_count": 13,
+      "decision_overhead_s": 0.0005651789999774337,
+      "oracle_best_policy": "DFS",
+      "oracle_best_expanded": 147,
+      "static_initial_expanded": 477,
+      "regret_vs_oracle": 330,
+      "regret_vs_static_initial": 0,
+      "trajectory": [
+        {
+          "active": "BFS",
+          "expanded_total": 32,
+          "active_expanded": 32,
+          "progress": 1.0,
+          "frontier": 8
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 64,
+          "active_expanded": 64,
+          "progress": 1.0,
+          "frontier": 8
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 96,
+          "active_expanded": 96,
+          "progress": 1.0,
+          "frontier": 13
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 128,
+          "active_expanded": 128,
+          "progress": 1.0,
+          "frontier": 15
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 160,
+          "active_expanded": 160,
+          "progress": 1.0,
+          "frontier": 23
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 192,
+          "active_expanded": 192,
+          "progress": 1.0,
+          "frontier": 24
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 224,
+          "active_expanded": 224,
+          "progress": 1.0,
+          "frontier": 24
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 256,
+          "active_expanded": 256,
+          "progress": 1.0,
+          "frontier": 24
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 288,
+          "active_expanded": 288,
+          "progress": 1.0,
+          "frontier": 27
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 320,
+          "active_expanded": 320,
+          "progress": 1.0,
+          "frontier": 27
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 352,
+          "active_expanded": 352,
+          "progress": 1.0,
+          "frontier": 27
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 384,
+          "active_expanded": 384,
+          "progress": 1.0,
+          "frontier": 27
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 416,
+          "active_expanded": 416,
+          "progress": 1.0,
+          "frontier": 27
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 448,
+          "active_expanded": 448,
+          "progress": 1.0,
+          "frontier": 27
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 477,
+          "active_expanded": 477,
+          "progress": 1.0,
+          "frontier": 27
+        }
+      ],
+      "reason": [
+        "goal reached by BFS after 477 expansions"
+      ]
+    },
+    {
+      "index": 6,
+      "instance": "grid_24x24_p0.20_unit_zero_s5052",
+      "initial": "DFS",
+      "selected": "DFS",
+      "found": true,
+      "expanded": 347,
+      "switches": 0,
+      "switch_cost_expansions": 0,
+      "effective_expanded": 347,
+      "decision_count": 9,
+      "decision_overhead_s": 0.0006093950000831683,
+      "oracle_best_policy": "DFS",
+      "oracle_best_expanded": 348,
+      "static_initial_expanded": 348,
+      "regret_vs_oracle": -1,
+      "regret_vs_static_initial": -1,
+      "trajectory": [
+        {
+          "active": "DFS",
+          "expanded_total": 32,
+          "active_expanded": 32,
+          "progress": 1.0,
+          "frontier": 32
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 64,
+          "active_expanded": 64,
+          "progress": 1.0,
+          "frontier": 59
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 96,
+          "active_expanded": 96,
+          "progress": 1.0,
+          "frontier": 91
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 128,
+          "active_expanded": 128,
+          "progress": 1.0,
+          "frontier": 118
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 160,
+          "active_expanded": 160,
+          "progress": 1.0,
+          "frontier": 122
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 192,
+          "active_expanded": 192,
+          "progress": 1.0,
+          "frontier": 136
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 224,
+          "active_expanded": 224,
+          "progress": 1.0,
+          "frontier": 164
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 256,
+          "active_expanded": 256,
+          "progress": 1.0,
+          "frontier": 168
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 288,
+          "active_expanded": 288,
+          "progress": 1.0,
+          "frontier": 168
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 320,
+          "active_expanded": 320,
+          "progress": 1.0,
+          "frontier": 168
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 347,
+          "active_expanded": 347,
+          "progress": 1.0,
+          "frontier": 168
+        }
+      ],
+      "reason": [
+        "goal reached by DFS after 347 expansions"
+      ]
+    },
+    {
+      "index": 7,
+      "instance": "grid_24x24_p0.20_unit_manhattan_s4053",
+      "initial": "BFS",
+      "selected": "BFS",
+      "found": true,
+      "expanded": 464,
+      "switches": 0,
+      "switch_cost_expansions": 0,
+      "effective_expanded": 464,
+      "decision_count": 13,
+      "decision_overhead_s": 0.0005543130000660312,
+      "oracle_best_policy": "Greedy",
+      "oracle_best_expanded": 49,
+      "static_initial_expanded": 464,
+      "regret_vs_oracle": 415,
+      "regret_vs_static_initial": 0,
+      "trajectory": [
+        {
+          "active": "BFS",
+          "expanded_total": 32,
+          "active_expanded": 32,
+          "progress": 0.21739130434782608,
+          "frontier": 7
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 64,
+          "active_expanded": 64,
+          "progress": 0.30434782608695654,
+          "frontier": 9
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.17391304347826086
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 96,
+          "active_expanded": 96,
+          "progress": 0.391304347826087,
+          "frontier": 13
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.32608695652173914
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 128,
+          "active_expanded": 128,
+          "progress": 0.43478260869565216,
+          "frontier": 17
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.5
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 160,
+          "active_expanded": 160,
+          "progress": 0.4782608695652174,
+          "frontier": 22
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.6739130434782609
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 192,
+          "active_expanded": 192,
+          "progress": 0.5217391304347826,
+          "frontier": 23
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.8260869565217391
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 224,
+          "active_expanded": 224,
+          "progress": 0.5434782608695652,
+          "frontier": 23
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 256,
+          "active_expanded": 256,
+          "progress": 0.5869565217391305,
+          "frontier": 24
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 288,
+          "active_expanded": 288,
+          "progress": 0.6086956521739131,
+          "frontier": 24
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 320,
+          "active_expanded": 320,
+          "progress": 0.6521739130434783,
+          "frontier": 24
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 352,
+          "active_expanded": 352,
+          "progress": 0.6956521739130435,
+          "frontier": 24
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 384,
+          "active_expanded": 384,
+          "progress": 0.7608695652173914,
+          "frontier": 24
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 416,
+          "active_expanded": 416,
+          "progress": 0.8260869565217391,
+          "frontier": 24
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 448,
+          "active_expanded": 448,
+          "progress": 0.9130434782608695,
+          "frontier": 24
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 464,
+          "active_expanded": 464,
+          "progress": 1.0,
+          "frontier": 24
+        }
+      ],
+      "reason": [
+        "goal reached by BFS after 464 expansions"
+      ]
+    },
+    {
+      "index": 8,
+      "instance": "grid_24x24_p0.20_unit_manhattan_s4046",
+      "initial": "DFS",
+      "selected": "DFS",
+      "found": true,
+      "expanded": 120,
+      "switches": 0,
+      "switch_cost_expansions": 0,
+      "effective_expanded": 120,
+      "decision_count": 2,
+      "decision_overhead_s": 0.00021500000002561137,
+      "oracle_best_policy": "Greedy",
+      "oracle_best_expanded": 49,
+      "static_initial_expanded": 121,
+      "regret_vs_oracle": 71,
+      "regret_vs_static_initial": -1,
+      "trajectory": [
+        {
+          "active": "DFS",
+          "expanded_total": 32,
+          "active_expanded": 32,
+          "progress": 0.6739130434782609,
+          "frontier": 36
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 64,
+          "active_expanded": 64,
+          "progress": 0.6739130434782609,
+          "frontier": 70
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.10869565217391304
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.17391304347826086
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 96,
+          "active_expanded": 96,
+          "progress": 0.6739130434782609,
+          "frontier": 83
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.15217391304347827
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.34782608695652173
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 120,
+          "active_expanded": 120,
+          "progress": 0.9565217391304348,
+          "frontier": 102
+        }
+      ],
+      "reason": [
+        "goal reached by DFS after 120 expansions"
+      ]
+    },
+    {
+      "index": 9,
+      "instance": "grid_24x24_p0.20_unit_zero_s5054",
+      "initial": "BFS",
+      "selected": "BFS",
+      "found": true,
+      "expanded": 489,
+      "switches": 0,
+      "switch_cost_expansions": 0,
+      "effective_expanded": 489,
+      "decision_count": 14,
+      "decision_overhead_s": 0.0006450779999340739,
+      "oracle_best_policy": "DFS",
+      "oracle_best_expanded": 323,
+      "static_initial_expanded": 489,
+      "regret_vs_oracle": 166,
+      "regret_vs_static_initial": 0,
+      "trajectory": [
+        {
+          "active": "BFS",
+          "expanded_total": 32,
+          "active_expanded": 32,
+          "progress": 1.0,
+          "frontier": 10
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 64,
+          "active_expanded": 64,
+          "progress": 1.0,
+          "frontier": 13
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 96,
+          "active_expanded": 96,
+          "progress": 1.0,
+          "frontier": 14
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 128,
+          "active_expanded": 128,
+          "progress": 1.0,
+          "frontier": 15
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 160,
+          "active_expanded": 160,
+          "progress": 1.0,
+          "frontier": 17
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 192,
+          "active_expanded": 192,
+          "progress": 1.0,
+          "frontier": 19
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 224,
+          "active_expanded": 224,
+          "progress": 1.0,
+          "frontier": 20
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 256,
+          "active_expanded": 256,
+          "progress": 1.0,
+          "frontier": 21
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 288,
+          "active_expanded": 288,
+          "progress": 1.0,
+          "frontier": 21
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 320,
+          "active_expanded": 320,
+          "progress": 1.0,
+          "frontier": 22
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 352,
+          "active_expanded": 352,
+          "progress": 1.0,
+          "frontier": 22
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 384,
+          "active_expanded": 384,
+          "progress": 1.0,
+          "frontier": 22
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 416,
+          "active_expanded": 416,
+          "progress": 1.0,
+          "frontier": 22
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 448,
+          "active_expanded": 448,
+          "progress": 1.0,
+          "frontier": 22
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 480,
+          "active_expanded": 480,
+          "progress": 1.0,
+          "frontier": 22
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 489,
+          "active_expanded": 489,
+          "progress": 1.0,
+          "frontier": 22
+        }
+      ],
+      "reason": [
+        "goal reached by BFS after 489 expansions"
+      ]
+    },
+    {
+      "index": 10,
+      "instance": "grid_24x24_p0.20_unit_zero_s5043",
+      "initial": "DFS",
+      "selected": "DFS",
+      "found": true,
+      "expanded": 199,
+      "switches": 0,
+      "switch_cost_expansions": 0,
+      "effective_expanded": 199,
+      "decision_count": 5,
+      "decision_overhead_s": 0.00040156599993679265,
+      "oracle_best_policy": "DFS",
+      "oracle_best_expanded": 200,
+      "static_initial_expanded": 200,
+      "regret_vs_oracle": -1,
+      "regret_vs_static_initial": -1,
+      "trajectory": [
+        {
+          "active": "DFS",
+          "expanded_total": 32,
+          "active_expanded": 32,
+          "progress": 1.0,
+          "frontier": 26
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 64,
+          "active_expanded": 64,
+          "progress": 1.0,
+          "frontier": 53
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 96,
+          "active_expanded": 96,
+          "progress": 1.0,
+          "frontier": 93
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 128,
+          "active_expanded": 128,
+          "progress": 1.0,
+          "frontier": 126
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 160,
+          "active_expanded": 160,
+          "progress": 1.0,
+          "frontier": 136
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 192,
+          "active_expanded": 192,
+          "progress": 1.0,
+          "frontier": 136
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 199,
+          "active_expanded": 199,
+          "progress": 1.0,
+          "frontier": 137
+        }
+      ],
+      "reason": [
+        "goal reached by DFS after 199 expansions"
+      ]
+    },
+    {
+      "index": 11,
+      "instance": "grid_24x24_p0.20_unit_zero_s5050",
+      "initial": "BFS",
+      "selected": "BFS",
+      "found": true,
+      "expanded": 483,
+      "switches": 0,
+      "switch_cost_expansions": 0,
+      "effective_expanded": 483,
+      "decision_count": 14,
+      "decision_overhead_s": 0.0006052389999240404,
+      "oracle_best_policy": "DFS",
+      "oracle_best_expanded": 144,
+      "static_initial_expanded": 483,
+      "regret_vs_oracle": 339,
+      "regret_vs_static_initial": 0,
+      "trajectory": [
+        {
+          "active": "BFS",
+          "expanded_total": 32,
+          "active_expanded": 32,
+          "progress": 1.0,
+          "frontier": 9
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 64,
+          "active_expanded": 64,
+          "progress": 1.0,
+          "frontier": 11
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 96,
+          "active_expanded": 96,
+          "progress": 1.0,
+          "frontier": 14
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 128,
+          "active_expanded": 128,
+          "progress": 1.0,
+          "frontier": 16
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 160,
+          "active_expanded": 160,
+          "progress": 1.0,
+          "frontier": 19
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 192,
+          "active_expanded": 192,
+          "progress": 1.0,
+          "frontier": 19
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 224,
+          "active_expanded": 224,
+          "progress": 1.0,
+          "frontier": 19
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 256,
+          "active_expanded": 256,
+          "progress": 1.0,
+          "frontier": 21
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 288,
+          "active_expanded": 288,
+          "progress": 1.0,
+          "frontier": 23
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 320,
+          "active_expanded": 320,
+          "progress": 1.0,
+          "frontier": 23
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 352,
+          "active_expanded": 352,
+          "progress": 1.0,
+          "frontier": 23
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 384,
+          "active_expanded": 384,
+          "progress": 1.0,
+          "frontier": 23
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 416,
+          "active_expanded": 416,
+          "progress": 1.0,
+          "frontier": 23
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 448,
+          "active_expanded": 448,
+          "progress": 1.0,
+          "frontier": 23
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 480,
+          "active_expanded": 480,
+          "progress": 1.0,
+          "frontier": 23
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 483,
+          "active_expanded": 483,
+          "progress": 1.0,
+          "frontier": 23
+        }
+      ],
+      "reason": [
+        "goal reached by BFS after 483 expansions"
+      ]
+    },
+    {
+      "index": 12,
+      "instance": "grid_24x24_p0.20_unit_zero_s5045",
+      "initial": "DFS",
+      "selected": "DFS",
+      "found": true,
+      "expanded": 231,
+      "switches": 0,
+      "switch_cost_expansions": 0,
+      "effective_expanded": 231,
+      "decision_count": 6,
+      "decision_overhead_s": 0.00040697500003261666,
+      "oracle_best_policy": "DFS",
+      "oracle_best_expanded": 232,
+      "static_initial_expanded": 232,
+      "regret_vs_oracle": -1,
+      "regret_vs_static_initial": -1,
+      "trajectory": [
+        {
+          "active": "DFS",
+          "expanded_total": 32,
+          "active_expanded": 32,
+          "progress": 1.0,
+          "frontier": 24
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 64,
+          "active_expanded": 64,
+          "progress": 1.0,
+          "frontier": 46
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 96,
+          "active_expanded": 96,
+          "progress": 1.0,
+          "frontier": 73
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 128,
+          "active_expanded": 128,
+          "progress": 1.0,
+          "frontier": 107
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 160,
+          "active_expanded": 160,
+          "progress": 1.0,
+          "frontier": 117
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 192,
+          "active_expanded": 192,
+          "progress": 1.0,
+          "frontier": 120
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 224,
+          "active_expanded": 224,
+          "progress": 1.0,
+          "frontier": 120
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 231,
+          "active_expanded": 231,
+          "progress": 1.0,
+          "frontier": 120
+        }
+      ],
+      "reason": [
+        "goal reached by DFS after 231 expansions"
+      ]
+    },
+    {
+      "index": 13,
+      "instance": "grid_24x24_p0.20_unit_manhattan_s4060",
+      "initial": "BFS",
+      "selected": "BFS",
+      "found": true,
+      "expanded": 460,
+      "switches": 0,
+      "switch_cost_expansions": 0,
+      "effective_expanded": 460,
+      "decision_count": 13,
+      "decision_overhead_s": 0.0005477929998960462,
+      "oracle_best_policy": "Greedy",
+      "oracle_best_expanded": 57,
+      "static_initial_expanded": 460,
+      "regret_vs_oracle": 403,
+      "regret_vs_static_initial": 0,
+      "trajectory": [
+        {
+          "active": "BFS",
+          "expanded_total": 32,
+          "active_expanded": 32,
+          "progress": 0.21739130434782608,
+          "frontier": 9
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 64,
+          "active_expanded": 64,
+          "progress": 0.30434782608695654,
+          "frontier": 12
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.17391304347826086
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 96,
+          "active_expanded": 96,
+          "progress": 0.3695652173913043,
+          "frontier": 15
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.34782608695652173
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 128,
+          "active_expanded": 128,
+          "progress": 0.41304347826086957,
+          "frontier": 15
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.5217391304347826
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 160,
+          "active_expanded": 160,
+          "progress": 0.4782608695652174,
+          "frontier": 17
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.6086956521739131
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 192,
+          "active_expanded": 192,
+          "progress": 0.5217391304347826,
+          "frontier": 17
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.6521739130434783
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 224,
+          "active_expanded": 224,
+          "progress": 0.5652173913043478,
+          "frontier": 18
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.8260869565217391
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 256,
+          "active_expanded": 256,
+          "progress": 0.6086956521739131,
+          "frontier": 18
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 288,
+          "active_expanded": 288,
+          "progress": 0.6521739130434783,
+          "frontier": 18
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 320,
+          "active_expanded": 320,
+          "progress": 0.6956521739130435,
+          "frontier": 20
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 352,
+          "active_expanded": 352,
+          "progress": 0.7391304347826086,
+          "frontier": 21
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 384,
+          "active_expanded": 384,
+          "progress": 0.7608695652173914,
+          "frontier": 22
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 416,
+          "active_expanded": 416,
+          "progress": 0.8260869565217391,
+          "frontier": 22
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 448,
+          "active_expanded": 448,
+          "progress": 0.9130434782608695,
+          "frontier": 22
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 460,
+          "active_expanded": 460,
+          "progress": 1.0,
+          "frontier": 22
+        }
+      ],
+      "reason": [
+        "goal reached by BFS after 460 expansions"
+      ]
+    },
+    {
+      "index": 14,
+      "instance": "grid_24x24_p0.20_unit_manhattan_s4054",
+      "initial": "DFS",
+      "selected": "DFS",
+      "found": true,
+      "expanded": 249,
+      "switches": 0,
+      "switch_cost_expansions": 0,
+      "effective_expanded": 249,
+      "decision_count": 6,
+      "decision_overhead_s": 0.00044837499990535434,
+      "oracle_best_policy": "Greedy",
+      "oracle_best_expanded": 65,
+      "static_initial_expanded": 250,
+      "regret_vs_oracle": 184,
+      "regret_vs_static_initial": -1,
+      "trajectory": [
+        {
+          "active": "DFS",
+          "expanded_total": 32,
+          "active_expanded": 32,
+          "progress": 0.34782608695652173,
+          "frontier": 24
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 64,
+          "active_expanded": 64,
+          "progress": 0.6956521739130435,
+          "frontier": 62
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.08695652173913043
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.17391304347826086
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 96,
+          "active_expanded": 96,
+          "progress": 0.6956521739130435,
+          "frontier": 80
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.13043478260869565
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.34782608695652173
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 128,
+          "active_expanded": 128,
+          "progress": 0.9347826086956522,
+          "frontier": 111
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 160,
+          "active_expanded": 160,
+          "progress": 0.9347826086956522,
+          "frontier": 133
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.15217391304347827
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.43478260869565216
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 192,
+          "active_expanded": 192,
+          "progress": 0.9347826086956522,
+          "frontier": 149
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.1956521739130435
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.6086956521739131
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 224,
+          "active_expanded": 224,
+          "progress": 0.9347826086956522,
+          "frontier": 149
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.2391304347826087
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.7391304347826086
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 249,
+          "active_expanded": 249,
+          "progress": 0.9565217391304348,
+          "frontier": 149
+        }
+      ],
+      "reason": [
+        "goal reached by DFS after 249 expansions"
+      ]
+    },
+    {
+      "index": 15,
+      "instance": "grid_24x24_p0.20_unit_zero_s5056",
+      "initial": "BFS",
+      "selected": "BFS",
+      "found": true,
+      "expanded": 457,
+      "switches": 0,
+      "switch_cost_expansions": 0,
+      "effective_expanded": 457,
+      "decision_count": 13,
+      "decision_overhead_s": 0.0006560540000464243,
+      "oracle_best_policy": "DFS",
+      "oracle_best_expanded": 259,
+      "static_initial_expanded": 457,
+      "regret_vs_oracle": 198,
+      "regret_vs_static_initial": 0,
+      "trajectory": [
+        {
+          "active": "BFS",
+          "expanded_total": 32,
+          "active_expanded": 32,
+          "progress": 1.0,
+          "frontier": 10
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 64,
+          "active_expanded": 64,
+          "progress": 1.0,
+          "frontier": 10
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 96,
+          "active_expanded": 96,
+          "progress": 1.0,
+          "frontier": 15
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 128,
+          "active_expanded": 128,
+          "progress": 1.0,
+          "frontier": 15
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 160,
+          "active_expanded": 160,
+          "progress": 1.0,
+          "frontier": 15
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 192,
+          "active_expanded": 192,
+          "progress": 1.0,
+          "frontier": 17
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 224,
+          "active_expanded": 224,
+          "progress": 1.0,
+          "frontier": 18
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 256,
+          "active_expanded": 256,
+          "progress": 1.0,
+          "frontier": 25
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 288,
+          "active_expanded": 288,
+          "progress": 1.0,
+          "frontier": 25
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 320,
+          "active_expanded": 320,
+          "progress": 1.0,
+          "frontier": 25
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 352,
+          "active_expanded": 352,
+          "progress": 1.0,
+          "frontier": 25
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 384,
+          "active_expanded": 384,
+          "progress": 1.0,
+          "frontier": 25
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 416,
+          "active_expanded": 416,
+          "progress": 1.0,
+          "frontier": 25
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 448,
+          "active_expanded": 448,
+          "progress": 1.0,
+          "frontier": 25
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 457,
+          "active_expanded": 457,
+          "progress": 1.0,
+          "frontier": 25
+        }
+      ],
+      "reason": [
+        "goal reached by BFS after 457 expansions"
+      ]
+    },
+    {
+      "index": 16,
+      "instance": "grid_24x24_p0.20_unit_zero_s5057",
+      "initial": "DFS",
+      "selected": "DFS",
+      "found": true,
+      "expanded": 158,
+      "switches": 0,
+      "switch_cost_expansions": 0,
+      "effective_expanded": 158,
+      "decision_count": 3,
+      "decision_overhead_s": 0.00028620500006582006,
+      "oracle_best_policy": "DFS",
+      "oracle_best_expanded": 159,
+      "static_initial_expanded": 159,
+      "regret_vs_oracle": -1,
+      "regret_vs_static_initial": -1,
+      "trajectory": [
+        {
+          "active": "DFS",
+          "expanded_total": 32,
+          "active_expanded": 32,
+          "progress": 1.0,
+          "frontier": 35
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 64,
+          "active_expanded": 64,
+          "progress": 1.0,
+          "frontier": 73
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 96,
+          "active_expanded": 96,
+          "progress": 1.0,
+          "frontier": 90
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 128,
+          "active_expanded": 128,
+          "progress": 1.0,
+          "frontier": 102
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 158,
+          "active_expanded": 158,
+          "progress": 1.0,
+          "frontier": 113
+        }
+      ],
+      "reason": [
+        "goal reached by DFS after 158 expansions"
+      ]
+    },
+    {
+      "index": 17,
+      "instance": "grid_24x24_p0.20_unit_zero_s5048",
+      "initial": "BFS",
+      "selected": "BFS",
+      "found": true,
+      "expanded": 466,
+      "switches": 0,
+      "switch_cost_expansions": 0,
+      "effective_expanded": 466,
+      "decision_count": 13,
+      "decision_overhead_s": 0.0005926300000282936,
+      "oracle_best_policy": "DFS",
+      "oracle_best_expanded": 303,
+      "static_initial_expanded": 466,
+      "regret_vs_oracle": 163,
+      "regret_vs_static_initial": 0,
+      "trajectory": [
+        {
+          "active": "BFS",
+          "expanded_total": 32,
+          "active_expanded": 32,
+          "progress": 1.0,
+          "frontier": 8
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 64,
+          "active_expanded": 64,
+          "progress": 1.0,
+          "frontier": 12
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 96,
+          "active_expanded": 96,
+          "progress": 1.0,
+          "frontier": 13
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 128,
+          "active_expanded": 128,
+          "progress": 1.0,
+          "frontier": 17
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 160,
+          "active_expanded": 160,
+          "progress": 1.0,
+          "frontier": 20
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 192,
+          "active_expanded": 192,
+          "progress": 1.0,
+          "frontier": 20
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 224,
+          "active_expanded": 224,
+          "progress": 1.0,
+          "frontier": 20
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 256,
+          "active_expanded": 256,
+          "progress": 1.0,
+          "frontier": 20
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 288,
+          "active_expanded": 288,
+          "progress": 1.0,
+          "frontier": 24
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 320,
+          "active_expanded": 320,
+          "progress": 1.0,
+          "frontier": 24
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 352,
+          "active_expanded": 352,
+          "progress": 1.0,
+          "frontier": 24
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 384,
+          "active_expanded": 384,
+          "progress": 1.0,
+          "frontier": 24
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 416,
+          "active_expanded": 416,
+          "progress": 1.0,
+          "frontier": 24
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 448,
+          "active_expanded": 448,
+          "progress": 1.0,
+          "frontier": 24
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 466,
+          "active_expanded": 466,
+          "progress": 1.0,
+          "frontier": 24
+        }
+      ],
+      "reason": [
+        "goal reached by BFS after 466 expansions"
+      ]
+    },
+    {
+      "index": 18,
+      "instance": "grid_24x24_p0.20_unit_manhattan_s4055",
+      "initial": "DFS",
+      "selected": "DFS",
+      "found": true,
+      "expanded": 200,
+      "switches": 0,
+      "switch_cost_expansions": 0,
+      "effective_expanded": 200,
+      "decision_count": 5,
+      "decision_overhead_s": 0.000360375000127533,
+      "oracle_best_policy": "Greedy",
+      "oracle_best_expanded": 63,
+      "static_initial_expanded": 201,
+      "regret_vs_oracle": 137,
+      "regret_vs_static_initial": -1,
+      "trajectory": [
+        {
+          "active": "DFS",
+          "expanded_total": 32,
+          "active_expanded": 32,
+          "progress": 0.6086956521739131,
+          "frontier": 33
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 64,
+          "active_expanded": 64,
+          "progress": 0.6086956521739131,
+          "frontier": 44
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.08695652173913043
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.17391304347826086
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 96,
+          "active_expanded": 96,
+          "progress": 0.5869565217391305,
+          "frontier": 44
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 128,
+          "active_expanded": 128,
+          "progress": 0.5869565217391305,
+          "frontier": 73
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.13043478260869565
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.34782608695652173
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 160,
+          "active_expanded": 160,
+          "progress": 0.8913043478260869,
+          "frontier": 93
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 192,
+          "active_expanded": 192,
+          "progress": 0.8913043478260869,
+          "frontier": 122
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.17391304347826086
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.5217391304347826
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 200,
+          "active_expanded": 200,
+          "progress": 0.9565217391304348,
+          "frontier": 126
+        }
+      ],
+      "reason": [
+        "goal reached by DFS after 200 expansions"
+      ]
+    },
+    {
+      "index": 19,
+      "instance": "grid_24x24_p0.20_unit_zero_s5044",
+      "initial": "BFS",
+      "selected": "BFS",
+      "found": true,
+      "expanded": 470,
+      "switches": 0,
+      "switch_cost_expansions": 0,
+      "effective_expanded": 470,
+      "decision_count": 13,
+      "decision_overhead_s": 0.0005918280000969389,
+      "oracle_best_policy": "DFS",
+      "oracle_best_expanded": 310,
+      "static_initial_expanded": 470,
+      "regret_vs_oracle": 160,
+      "regret_vs_static_initial": 0,
+      "trajectory": [
+        {
+          "active": "BFS",
+          "expanded_total": 32,
+          "active_expanded": 32,
+          "progress": 1.0,
+          "frontier": 9
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 64,
+          "active_expanded": 64,
+          "progress": 1.0,
+          "frontier": 11
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 96,
+          "active_expanded": 96,
+          "progress": 1.0,
+          "frontier": 13
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 128,
+          "active_expanded": 128,
+          "progress": 1.0,
+          "frontier": 16
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 160,
+          "active_expanded": 160,
+          "progress": 1.0,
+          "frontier": 16
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 192,
+          "active_expanded": 192,
+          "progress": 1.0,
+          "frontier": 16
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 224,
+          "active_expanded": 224,
+          "progress": 1.0,
+          "frontier": 17
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 256,
+          "active_expanded": 256,
+          "progress": 1.0,
+          "frontier": 20
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 288,
+          "active_expanded": 288,
+          "progress": 1.0,
+          "frontier": 25
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 320,
+          "active_expanded": 320,
+          "progress": 1.0,
+          "frontier": 26
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 352,
+          "active_expanded": 352,
+          "progress": 1.0,
+          "frontier": 26
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 384,
+          "active_expanded": 384,
+          "progress": 1.0,
+          "frontier": 26
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 416,
+          "active_expanded": 416,
+          "progress": 1.0,
+          "frontier": 26
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 448,
+          "active_expanded": 448,
+          "progress": 1.0,
+          "frontier": 26
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 470,
+          "active_expanded": 470,
+          "progress": 1.0,
+          "frontier": 26
+        }
+      ],
+      "reason": [
+        "goal reached by BFS after 470 expansions"
+      ]
+    },
+    {
+      "index": 20,
+      "instance": "grid_24x24_p0.20_unit_zero_s5042",
+      "initial": "DFS",
+      "selected": "DFS",
+      "found": true,
+      "expanded": 159,
+      "switches": 0,
+      "switch_cost_expansions": 0,
+      "effective_expanded": 159,
+      "decision_count": 3,
+      "decision_overhead_s": 0.0002719639999213541,
+      "oracle_best_policy": "DFS",
+      "oracle_best_expanded": 160,
+      "static_initial_expanded": 160,
+      "regret_vs_oracle": -1,
+      "regret_vs_static_initial": -1,
+      "trajectory": [
+        {
+          "active": "DFS",
+          "expanded_total": 32,
+          "active_expanded": 32,
+          "progress": 1.0,
+          "frontier": 28
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 64,
+          "active_expanded": 64,
+          "progress": 1.0,
+          "frontier": 65
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 96,
+          "active_expanded": 96,
+          "progress": 1.0,
+          "frontier": 94
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 128,
+          "active_expanded": 128,
+          "progress": 1.0,
+          "frontier": 98
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 159,
+          "active_expanded": 159,
+          "progress": 1.0,
+          "frontier": 121
+        }
+      ],
+      "reason": [
+        "goal reached by DFS after 159 expansions"
+      ]
+    },
+    {
+      "index": 21,
+      "instance": "grid_24x24_p0.20_unit_zero_s5053",
+      "initial": "BFS",
+      "selected": "BFS",
+      "found": true,
+      "expanded": 486,
+      "switches": 0,
+      "switch_cost_expansions": 0,
+      "effective_expanded": 486,
+      "decision_count": 14,
+      "decision_overhead_s": 0.0007079810000050202,
+      "oracle_best_policy": "DFS",
+      "oracle_best_expanded": 214,
+      "static_initial_expanded": 486,
+      "regret_vs_oracle": 272,
+      "regret_vs_static_initial": 0,
+      "trajectory": [
+        {
+          "active": "BFS",
+          "expanded_total": 32,
+          "active_expanded": 32,
+          "progress": 1.0,
+          "frontier": 9
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 64,
+          "active_expanded": 64,
+          "progress": 1.0,
+          "frontier": 15
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 96,
+          "active_expanded": 96,
+          "progress": 1.0,
+          "frontier": 16
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 128,
+          "active_expanded": 128,
+          "progress": 1.0,
+          "frontier": 16
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 160,
+          "active_expanded": 160,
+          "progress": 1.0,
+          "frontier": 16
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 192,
+          "active_expanded": 192,
+          "progress": 1.0,
+          "frontier": 18
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 224,
+          "active_expanded": 224,
+          "progress": 1.0,
+          "frontier": 20
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 256,
+          "active_expanded": 256,
+          "progress": 1.0,
+          "frontier": 26
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 288,
+          "active_expanded": 288,
+          "progress": 1.0,
+          "frontier": 26
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 320,
+          "active_expanded": 320,
+          "progress": 1.0,
+          "frontier": 26
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 352,
+          "active_expanded": 352,
+          "progress": 1.0,
+          "frontier": 26
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 384,
+          "active_expanded": 384,
+          "progress": 1.0,
+          "frontier": 26
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 416,
+          "active_expanded": 416,
+          "progress": 1.0,
+          "frontier": 26
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 448,
+          "active_expanded": 448,
+          "progress": 1.0,
+          "frontier": 26
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 480,
+          "active_expanded": 480,
+          "progress": 1.0,
+          "frontier": 26
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 486,
+          "active_expanded": 486,
+          "progress": 1.0,
+          "frontier": 26
+        }
+      ],
+      "reason": [
+        "goal reached by BFS after 486 expansions"
+      ]
+    },
+    {
+      "index": 22,
+      "instance": "grid_24x24_p0.20_unit_zero_s5059",
+      "initial": "DFS",
+      "selected": "DFS",
+      "found": true,
+      "expanded": 221,
+      "switches": 0,
+      "switch_cost_expansions": 0,
+      "effective_expanded": 221,
+      "decision_count": 5,
+      "decision_overhead_s": 0.00041837100002339866,
+      "oracle_best_policy": "DFS",
+      "oracle_best_expanded": 222,
+      "static_initial_expanded": 222,
+      "regret_vs_oracle": -1,
+      "regret_vs_static_initial": -1,
+      "trajectory": [
+        {
+          "active": "DFS",
+          "expanded_total": 32,
+          "active_expanded": 32,
+          "progress": 1.0,
+          "frontier": 44
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 64,
+          "active_expanded": 64,
+          "progress": 1.0,
+          "frontier": 73
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 96,
+          "active_expanded": 96,
+          "progress": 1.0,
+          "frontier": 103
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 128,
+          "active_expanded": 128,
+          "progress": 1.0,
+          "frontier": 118
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 160,
+          "active_expanded": 160,
+          "progress": 1.0,
+          "frontier": 130
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 192,
+          "active_expanded": 192,
+          "progress": 1.0,
+          "frontier": 130
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 221,
+          "active_expanded": 221,
+          "progress": 1.0,
+          "frontier": 130
+        }
+      ],
+      "reason": [
+        "goal reached by DFS after 221 expansions"
+      ]
+    },
+    {
+      "index": 23,
+      "instance": "grid_24x24_p0.20_unit_zero_s5051",
+      "initial": "BFS",
+      "selected": "BFS",
+      "found": true,
+      "expanded": 485,
+      "switches": 0,
+      "switch_cost_expansions": 0,
+      "effective_expanded": 485,
+      "decision_count": 14,
+      "decision_overhead_s": 0.0006119079998825327,
+      "oracle_best_policy": "DFS",
+      "oracle_best_expanded": 326,
+      "static_initial_expanded": 485,
+      "regret_vs_oracle": 159,
+      "regret_vs_static_initial": 0,
+      "trajectory": [
+        {
+          "active": "BFS",
+          "expanded_total": 32,
+          "active_expanded": 32,
+          "progress": 1.0,
+          "frontier": 8
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 64,
+          "active_expanded": 64,
+          "progress": 1.0,
+          "frontier": 12
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 96,
+          "active_expanded": 96,
+          "progress": 1.0,
+          "frontier": 15
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 128,
+          "active_expanded": 128,
+          "progress": 1.0,
+          "frontier": 15
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 160,
+          "active_expanded": 160,
+          "progress": 1.0,
+          "frontier": 16
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 192,
+          "active_expanded": 192,
+          "progress": 1.0,
+          "frontier": 22
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 224,
+          "active_expanded": 224,
+          "progress": 1.0,
+          "frontier": 22
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 256,
+          "active_expanded": 256,
+          "progress": 1.0,
+          "frontier": 23
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 288,
+          "active_expanded": 288,
+          "progress": 1.0,
+          "frontier": 28
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 320,
+          "active_expanded": 320,
+          "progress": 1.0,
+          "frontier": 28
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 352,
+          "active_expanded": 352,
+          "progress": 1.0,
+          "frontier": 28
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 384,
+          "active_expanded": 384,
+          "progress": 1.0,
+          "frontier": 28
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 416,
+          "active_expanded": 416,
+          "progress": 1.0,
+          "frontier": 28
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 448,
+          "active_expanded": 448,
+          "progress": 1.0,
+          "frontier": 28
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 480,
+          "active_expanded": 480,
+          "progress": 1.0,
+          "frontier": 28
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 485,
+          "active_expanded": 485,
+          "progress": 1.0,
+          "frontier": 28
+        }
+      ],
+      "reason": [
+        "goal reached by BFS after 485 expansions"
+      ]
+    },
+    {
+      "index": 24,
+      "instance": "grid_24x24_p0.20_unit_manhattan_s4061",
+      "initial": "DFS",
+      "selected": "DFS",
+      "found": true,
+      "expanded": 152,
+      "switches": 0,
+      "switch_cost_expansions": 0,
+      "effective_expanded": 152,
+      "decision_count": 3,
+      "decision_overhead_s": 0.00026751700011118373,
+      "oracle_best_policy": "Greedy",
+      "oracle_best_expanded": 48,
+      "static_initial_expanded": 153,
+      "regret_vs_oracle": 104,
+      "regret_vs_static_initial": -1,
+      "trajectory": [
+        {
+          "active": "DFS",
+          "expanded_total": 32,
+          "active_expanded": 32,
+          "progress": 0.5869565217391305,
+          "frontier": 37
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 64,
+          "active_expanded": 64,
+          "progress": 0.5869565217391305,
+          "frontier": 67
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.10869565217391304
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.17391304347826086
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 96,
+          "active_expanded": 96,
+          "progress": 0.8260869565217391,
+          "frontier": 88
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 128,
+          "active_expanded": 128,
+          "progress": 0.8260869565217391,
+          "frontier": 121
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.15217391304347827
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.32608695652173914
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 152,
+          "active_expanded": 152,
+          "progress": 0.9565217391304348,
+          "frontier": 141
+        }
+      ],
+      "reason": [
+        "goal reached by DFS after 152 expansions"
+      ]
+    },
+    {
+      "index": 25,
+      "instance": "grid_24x24_p0.20_unit_manhattan_s4058",
+      "initial": "BFS",
+      "selected": "BFS",
+      "found": true,
+      "expanded": 478,
+      "switches": 0,
+      "switch_cost_expansions": 0,
+      "effective_expanded": 478,
+      "decision_count": 13,
+      "decision_overhead_s": 0.0006800390001444612,
+      "oracle_best_policy": "Greedy",
+      "oracle_best_expanded": 51,
+      "static_initial_expanded": 478,
+      "regret_vs_oracle": 427,
+      "regret_vs_static_initial": 0,
+      "trajectory": [
+        {
+          "active": "BFS",
+          "expanded_total": 32,
+          "active_expanded": 32,
+          "progress": 0.21739130434782608,
+          "frontier": 7
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 64,
+          "active_expanded": 64,
+          "progress": 0.30434782608695654,
+          "frontier": 12
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.17391304347826086
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 96,
+          "active_expanded": 96,
+          "progress": 0.3695652173913043,
+          "frontier": 15
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.34782608695652173
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 128,
+          "active_expanded": 128,
+          "progress": 0.41304347826086957,
+          "frontier": 16
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.5
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 160,
+          "active_expanded": 160,
+          "progress": 0.4782608695652174,
+          "frontier": 16
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.6739130434782609
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 192,
+          "active_expanded": 192,
+          "progress": 0.5217391304347826,
+          "frontier": 20
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.782608695652174
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 224,
+          "active_expanded": 224,
+          "progress": 0.5434782608695652,
+          "frontier": 26
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.9565217391304348
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 256,
+          "active_expanded": 256,
+          "progress": 0.5652173913043478,
+          "frontier": 29
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 288,
+          "active_expanded": 288,
+          "progress": 0.6086956521739131,
+          "frontier": 29
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 320,
+          "active_expanded": 320,
+          "progress": 0.6304347826086957,
+          "frontier": 29
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 352,
+          "active_expanded": 352,
+          "progress": 0.6739130434782609,
+          "frontier": 29
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 384,
+          "active_expanded": 384,
+          "progress": 0.717391304347826,
+          "frontier": 29
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 416,
+          "active_expanded": 416,
+          "progress": 0.782608695652174,
+          "frontier": 29
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 448,
+          "active_expanded": 448,
+          "progress": 0.8695652173913043,
+          "frontier": 29
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 478,
+          "active_expanded": 478,
+          "progress": 1.0,
+          "frontier": 29
+        }
+      ],
+      "reason": [
+        "goal reached by BFS after 478 expansions"
+      ]
+    },
+    {
+      "index": 26,
+      "instance": "grid_24x24_p0.20_unit_zero_s5061",
+      "initial": "DFS",
+      "selected": "DFS",
+      "found": true,
+      "expanded": 278,
+      "switches": 0,
+      "switch_cost_expansions": 0,
+      "effective_expanded": 278,
+      "decision_count": 7,
+      "decision_overhead_s": 0.0004926310000428202,
+      "oracle_best_policy": "DFS",
+      "oracle_best_expanded": 279,
+      "static_initial_expanded": 279,
+      "regret_vs_oracle": -1,
+      "regret_vs_static_initial": -1,
+      "trajectory": [
+        {
+          "active": "DFS",
+          "expanded_total": 32,
+          "active_expanded": 32,
+          "progress": 1.0,
+          "frontier": 37
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 64,
+          "active_expanded": 64,
+          "progress": 1.0,
+          "frontier": 52
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 96,
+          "active_expanded": 96,
+          "progress": 1.0,
+          "frontier": 63
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 128,
+          "active_expanded": 128,
+          "progress": 1.0,
+          "frontier": 95
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 160,
+          "active_expanded": 160,
+          "progress": 1.0,
+          "frontier": 116
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 192,
+          "active_expanded": 192,
+          "progress": 1.0,
+          "frontier": 122
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 224,
+          "active_expanded": 224,
+          "progress": 1.0,
+          "frontier": 129
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 256,
+          "active_expanded": 256,
+          "progress": 1.0,
+          "frontier": 129
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 278,
+          "active_expanded": 278,
+          "progress": 1.0,
+          "frontier": 129
+        }
+      ],
+      "reason": [
+        "goal reached by DFS after 278 expansions"
+      ]
+    },
+    {
+      "index": 27,
+      "instance": "grid_24x24_p0.20_unit_zero_s5055",
+      "initial": "BFS",
+      "selected": "BFS",
+      "found": true,
+      "expanded": 450,
+      "switches": 0,
+      "switch_cost_expansions": 0,
+      "effective_expanded": 450,
+      "decision_count": 13,
+      "decision_overhead_s": 0.0007089020000421442,
+      "oracle_best_policy": "DFS",
+      "oracle_best_expanded": 186,
+      "static_initial_expanded": 450,
+      "regret_vs_oracle": 264,
+      "regret_vs_static_initial": 0,
+      "trajectory": [
+        {
+          "active": "BFS",
+          "expanded_total": 32,
+          "active_expanded": 32,
+          "progress": 1.0,
+          "frontier": 8
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 64,
+          "active_expanded": 64,
+          "progress": 1.0,
+          "frontier": 11
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 96,
+          "active_expanded": 96,
+          "progress": 1.0,
+          "frontier": 14
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 128,
+          "active_expanded": 128,
+          "progress": 1.0,
+          "frontier": 14
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 160,
+          "active_expanded": 160,
+          "progress": 1.0,
+          "frontier": 14
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 192,
+          "active_expanded": 192,
+          "progress": 1.0,
+          "frontier": 16
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 224,
+          "active_expanded": 224,
+          "progress": 1.0,
+          "frontier": 20
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 256,
+          "active_expanded": 256,
+          "progress": 1.0,
+          "frontier": 22
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 288,
+          "active_expanded": 288,
+          "progress": 1.0,
+          "frontier": 22
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 320,
+          "active_expanded": 320,
+          "progress": 1.0,
+          "frontier": 22
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 352,
+          "active_expanded": 352,
+          "progress": 1.0,
+          "frontier": 22
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 384,
+          "active_expanded": 384,
+          "progress": 1.0,
+          "frontier": 22
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 416,
+          "active_expanded": 416,
+          "progress": 1.0,
+          "frontier": 22
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 448,
+          "active_expanded": 448,
+          "progress": 1.0,
+          "frontier": 22
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 450,
+          "active_expanded": 450,
+          "progress": 1.0,
+          "frontier": 22
+        }
+      ],
+      "reason": [
+        "goal reached by BFS after 450 expansions"
+      ]
+    },
+    {
+      "index": 28,
+      "instance": "grid_24x24_p0.20_unit_manhattan_s4044",
+      "initial": "DFS",
+      "selected": "DFS",
+      "found": true,
+      "expanded": 276,
+      "switches": 0,
+      "switch_cost_expansions": 0,
+      "effective_expanded": 276,
+      "decision_count": 7,
+      "decision_overhead_s": 0.0005338930000107212,
+      "oracle_best_policy": "Greedy",
+      "oracle_best_expanded": 47,
+      "static_initial_expanded": 277,
+      "regret_vs_oracle": 229,
+      "regret_vs_static_initial": -1,
+      "trajectory": [
+        {
+          "active": "DFS",
+          "expanded_total": 32,
+          "active_expanded": 32,
+          "progress": 0.6739130434782609,
+          "frontier": 30
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 64,
+          "active_expanded": 64,
+          "progress": 0.6739130434782609,
+          "frontier": 59
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.08695652173913043
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.17391304347826086
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 96,
+          "active_expanded": 96,
+          "progress": 0.6739130434782609,
+          "frontier": 63
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.13043478260869565
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.34782608695652173
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 128,
+          "active_expanded": 128,
+          "progress": 0.6739130434782609,
+          "frontier": 63
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.17391304347826086
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.5217391304347826
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 160,
+          "active_expanded": 160,
+          "progress": 0.9565217391304348,
+          "frontier": 90
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 192,
+          "active_expanded": 192,
+          "progress": 0.9565217391304348,
+          "frontier": 106
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.1956521739130435
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.6956521739130435
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 224,
+          "active_expanded": 224,
+          "progress": 0.9565217391304348,
+          "frontier": 115
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.2391304347826087
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.8695652173913043
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 256,
+          "active_expanded": 256,
+          "progress": 0.9565217391304348,
+          "frontier": 115
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.2608695652173913
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 7,
+          "shadow_progress": 0.9565217391304348
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 276,
+          "active_expanded": 276,
+          "progress": 0.9565217391304348,
+          "frontier": 115
+        }
+      ],
+      "reason": [
+        "goal reached by DFS after 276 expansions"
+      ]
+    },
+    {
+      "index": 29,
+      "instance": "grid_24x24_p0.20_unit_manhattan_s4042",
+      "initial": "BFS",
+      "selected": "BFS",
+      "found": true,
+      "expanded": 464,
+      "switches": 0,
+      "switch_cost_expansions": 0,
+      "effective_expanded": 464,
+      "decision_count": 13,
+      "decision_overhead_s": 0.0005620740000722435,
+      "oracle_best_policy": "Greedy",
+      "oracle_best_expanded": 53,
+      "static_initial_expanded": 464,
+      "regret_vs_oracle": 411,
+      "regret_vs_static_initial": 0,
+      "trajectory": [
+        {
+          "active": "BFS",
+          "expanded_total": 32,
+          "active_expanded": 32,
+          "progress": 0.21739130434782608,
+          "frontier": 9
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 64,
+          "active_expanded": 64,
+          "progress": 0.2826086956521739,
+          "frontier": 12
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.17391304347826086
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 96,
+          "active_expanded": 96,
+          "progress": 0.34782608695652173,
+          "frontier": 12
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.2826086956521739
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 128,
+          "active_expanded": 128,
+          "progress": 0.41304347826086957,
+          "frontier": 12
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.43478260869565216
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 160,
+          "active_expanded": 160,
+          "progress": 0.4782608695652174,
+          "frontier": 19
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.6086956521739131
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 192,
+          "active_expanded": 192,
+          "progress": 0.5,
+          "frontier": 24
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.7391304347826086
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 224,
+          "active_expanded": 224,
+          "progress": 0.5434782608695652,
+          "frontier": 24
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.9130434782608695
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 256,
+          "active_expanded": 256,
+          "progress": 0.5869565217391305,
+          "frontier": 24
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 288,
+          "active_expanded": 288,
+          "progress": 0.6086956521739131,
+          "frontier": 24
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 320,
+          "active_expanded": 320,
+          "progress": 0.6521739130434783,
+          "frontier": 24
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 352,
+          "active_expanded": 352,
+          "progress": 0.6956521739130435,
+          "frontier": 24
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 384,
+          "active_expanded": 384,
+          "progress": 0.7391304347826086,
+          "frontier": 24
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 416,
+          "active_expanded": 416,
+          "progress": 0.8260869565217391,
+          "frontier": 24
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 448,
+          "active_expanded": 448,
+          "progress": 0.9130434782608695,
+          "frontier": 24
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 464,
+          "active_expanded": 464,
+          "progress": 1.0,
+          "frontier": 24
+        }
+      ],
+      "reason": [
+        "goal reached by BFS after 464 expansions"
+      ]
+    },
+    {
+      "index": 30,
+      "instance": "grid_24x24_p0.20_unit_zero_s5060",
+      "initial": "DFS",
+      "selected": "DFS",
+      "found": true,
+      "expanded": 118,
+      "switches": 0,
+      "switch_cost_expansions": 0,
+      "effective_expanded": 118,
+      "decision_count": 2,
+      "decision_overhead_s": 0.000209731000040847,
+      "oracle_best_policy": "DFS",
+      "oracle_best_expanded": 119,
+      "static_initial_expanded": 119,
+      "regret_vs_oracle": -1,
+      "regret_vs_static_initial": -1,
+      "trajectory": [
+        {
+          "active": "DFS",
+          "expanded_total": 32,
+          "active_expanded": 32,
+          "progress": 1.0,
+          "frontier": 36
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 64,
+          "active_expanded": 64,
+          "progress": 1.0,
+          "frontier": 56
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 96,
+          "active_expanded": 96,
+          "progress": 1.0,
+          "frontier": 79
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 118,
+          "active_expanded": 118,
+          "progress": 1.0,
+          "frontier": 104
+        }
+      ],
+      "reason": [
+        "goal reached by DFS after 118 expansions"
+      ]
+    },
+    {
+      "index": 31,
+      "instance": "grid_24x24_p0.20_unit_zero_s5049",
+      "initial": "BFS",
+      "selected": "BFS",
+      "found": true,
+      "expanded": 466,
+      "switches": 0,
+      "switch_cost_expansions": 0,
+      "effective_expanded": 466,
+      "decision_count": 13,
+      "decision_overhead_s": 0.000609355000051437,
+      "oracle_best_policy": "DFS",
+      "oracle_best_expanded": 327,
+      "static_initial_expanded": 466,
+      "regret_vs_oracle": 139,
+      "regret_vs_static_initial": 0,
+      "trajectory": [
+        {
+          "active": "BFS",
+          "expanded_total": 32,
+          "active_expanded": 32,
+          "progress": 1.0,
+          "frontier": 9
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 64,
+          "active_expanded": 64,
+          "progress": 1.0,
+          "frontier": 12
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 96,
+          "active_expanded": 96,
+          "progress": 1.0,
+          "frontier": 15
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 128,
+          "active_expanded": 128,
+          "progress": 1.0,
+          "frontier": 16
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 160,
+          "active_expanded": 160,
+          "progress": 1.0,
+          "frontier": 20
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 192,
+          "active_expanded": 192,
+          "progress": 1.0,
+          "frontier": 21
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 224,
+          "active_expanded": 224,
+          "progress": 1.0,
+          "frontier": 21
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 256,
+          "active_expanded": 256,
+          "progress": 1.0,
+          "frontier": 21
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 288,
+          "active_expanded": 288,
+          "progress": 1.0,
+          "frontier": 22
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 320,
+          "active_expanded": 320,
+          "progress": 1.0,
+          "frontier": 22
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 352,
+          "active_expanded": 352,
+          "progress": 1.0,
+          "frontier": 22
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 384,
+          "active_expanded": 384,
+          "progress": 1.0,
+          "frontier": 22
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 416,
+          "active_expanded": 416,
+          "progress": 1.0,
+          "frontier": 22
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 448,
+          "active_expanded": 448,
+          "progress": 1.0,
+          "frontier": 22
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 1.0
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 466,
+          "active_expanded": 466,
+          "progress": 1.0,
+          "frontier": 22
+        }
+      ],
+      "reason": [
+        "goal reached by BFS after 466 expansions"
+      ]
+    },
+    {
+      "index": 32,
+      "instance": "grid_24x24_p0.20_unit_manhattan_s4047",
+      "initial": "DFS",
+      "selected": "DFS",
+      "found": true,
+      "expanded": 189,
+      "switches": 0,
+      "switch_cost_expansions": 0,
+      "effective_expanded": 189,
+      "decision_count": 4,
+      "decision_overhead_s": 0.0003419469999244029,
+      "oracle_best_policy": "Greedy",
+      "oracle_best_expanded": 53,
+      "static_initial_expanded": 190,
+      "regret_vs_oracle": 136,
+      "regret_vs_static_initial": -1,
+      "trajectory": [
+        {
+          "active": "DFS",
+          "expanded_total": 32,
+          "active_expanded": 32,
+          "progress": 0.6304347826086957,
+          "frontier": 31
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 64,
+          "active_expanded": 64,
+          "progress": 0.6304347826086957,
+          "frontier": 67
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.08695652173913043
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.17391304347826086
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 96,
+          "active_expanded": 96,
+          "progress": 0.6304347826086957,
+          "frontier": 82
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.13043478260869565
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.34782608695652173
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 128,
+          "active_expanded": 128,
+          "progress": 0.8913043478260869,
+          "frontier": 111
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 160,
+          "active_expanded": 160,
+          "progress": 0.8913043478260869,
+          "frontier": 139
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.15217391304347827
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.5217391304347826
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 189,
+          "active_expanded": 189,
+          "progress": 0.9782608695652174,
+          "frontier": 162
+        }
+      ],
+      "reason": [
+        "goal reached by DFS after 189 expansions"
+      ]
+    },
+    {
+      "index": 33,
+      "instance": "grid_24x24_p0.20_unit_manhattan_s4048",
+      "initial": "BFS",
+      "selected": "BFS",
+      "found": true,
+      "expanded": 462,
+      "switches": 0,
+      "switch_cost_expansions": 0,
+      "effective_expanded": 462,
+      "decision_count": 13,
+      "decision_overhead_s": 0.0005461609998747008,
+      "oracle_best_policy": "Greedy",
+      "oracle_best_expanded": 55,
+      "static_initial_expanded": 462,
+      "regret_vs_oracle": 407,
+      "regret_vs_static_initial": 0,
+      "trajectory": [
+        {
+          "active": "BFS",
+          "expanded_total": 32,
+          "active_expanded": 32,
+          "progress": 0.1956521739130435,
+          "frontier": 10
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 64,
+          "active_expanded": 64,
+          "progress": 0.2826086956521739,
+          "frontier": 12
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.17391304347826086
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 96,
+          "active_expanded": 96,
+          "progress": 0.34782608695652173,
+          "frontier": 14
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.32608695652173914
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 128,
+          "active_expanded": 128,
+          "progress": 0.41304347826086957,
+          "frontier": 14
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.5
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 160,
+          "active_expanded": 160,
+          "progress": 0.4782608695652174,
+          "frontier": 17
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.5652173913043478
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 192,
+          "active_expanded": 192,
+          "progress": 0.5217391304347826,
+          "frontier": 22
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.7391304347826086
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 224,
+          "active_expanded": 224,
+          "progress": 0.5434782608695652,
+          "frontier": 22
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.8695652173913043
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 256,
+          "active_expanded": 256,
+          "progress": 0.5869565217391305,
+          "frontier": 22
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 288,
+          "active_expanded": 288,
+          "progress": 0.6304347826086957,
+          "frontier": 23
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 320,
+          "active_expanded": 320,
+          "progress": 0.6521739130434783,
+          "frontier": 25
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 352,
+          "active_expanded": 352,
+          "progress": 0.6956521739130435,
+          "frontier": 25
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 384,
+          "active_expanded": 384,
+          "progress": 0.7391304347826086,
+          "frontier": 25
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 416,
+          "active_expanded": 416,
+          "progress": 0.8043478260869565,
+          "frontier": 25
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 448,
+          "active_expanded": 448,
+          "progress": 0.9130434782608695,
+          "frontier": 25
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 462,
+          "active_expanded": 462,
+          "progress": 1.0,
+          "frontier": 25
+        }
+      ],
+      "reason": [
+        "goal reached by BFS after 462 expansions"
+      ]
+    },
+    {
+      "index": 34,
+      "instance": "grid_24x24_p0.20_unit_manhattan_s4050",
+      "initial": "DFS",
+      "selected": "DFS",
+      "found": true,
+      "expanded": 241,
+      "switches": 0,
+      "switch_cost_expansions": 0,
+      "effective_expanded": 241,
+      "decision_count": 6,
+      "decision_overhead_s": 0.00043194199997742544,
+      "oracle_best_policy": "Greedy",
+      "oracle_best_expanded": 47,
+      "static_initial_expanded": 242,
+      "regret_vs_oracle": 194,
+      "regret_vs_static_initial": -1,
+      "trajectory": [
+        {
+          "active": "DFS",
+          "expanded_total": 32,
+          "active_expanded": 32,
+          "progress": 0.6086956521739131,
+          "frontier": 41
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 64,
+          "active_expanded": 64,
+          "progress": 0.6956521739130435,
+          "frontier": 72
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 96,
+          "active_expanded": 96,
+          "progress": 0.8478260869565217,
+          "frontier": 115
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 128,
+          "active_expanded": 128,
+          "progress": 0.8478260869565217,
+          "frontier": 135
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.08695652173913043
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.17391304347826086
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 160,
+          "active_expanded": 160,
+          "progress": 0.8478260869565217,
+          "frontier": 144
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.15217391304347827
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.34782608695652173
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 192,
+          "active_expanded": 192,
+          "progress": 0.8478260869565217,
+          "frontier": 148
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.17391304347826086
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.5217391304347826
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 224,
+          "active_expanded": 224,
+          "progress": 0.8478260869565217,
+          "frontier": 148
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.1956521739130435
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.6956521739130435
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 241,
+          "active_expanded": 241,
+          "progress": 0.9565217391304348,
+          "frontier": 148
+        }
+      ],
+      "reason": [
+        "goal reached by DFS after 241 expansions"
+      ]
+    },
+    {
+      "index": 35,
+      "instance": "grid_24x24_p0.20_unit_manhattan_s4056",
+      "initial": "BFS",
+      "selected": "BFS",
+      "found": true,
+      "expanded": 464,
+      "switches": 0,
+      "switch_cost_expansions": 0,
+      "effective_expanded": 464,
+      "decision_count": 13,
+      "decision_overhead_s": 0.000563326000019515,
+      "oracle_best_policy": "Greedy",
+      "oracle_best_expanded": 52,
+      "static_initial_expanded": 464,
+      "regret_vs_oracle": 412,
+      "regret_vs_static_initial": 0,
+      "trajectory": [
+        {
+          "active": "BFS",
+          "expanded_total": 32,
+          "active_expanded": 32,
+          "progress": 0.1956521739130435,
+          "frontier": 8
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 64,
+          "active_expanded": 64,
+          "progress": 0.30434782608695654,
+          "frontier": 12
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.17391304347826086
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 96,
+          "active_expanded": 96,
+          "progress": 0.3695652173913043,
+          "frontier": 16
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.34782608695652173
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 128,
+          "active_expanded": 128,
+          "progress": 0.41304347826086957,
+          "frontier": 17
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.5217391304347826
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 160,
+          "active_expanded": 160,
+          "progress": 0.45652173913043476,
+          "frontier": 21
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.6739130434782609
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 192,
+          "active_expanded": 192,
+          "progress": 0.4782608695652174,
+          "frontier": 21
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.8043478260869565
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 224,
+          "active_expanded": 224,
+          "progress": 0.5217391304347826,
+          "frontier": 21
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.9347826086956522
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 256,
+          "active_expanded": 256,
+          "progress": 0.5652173913043478,
+          "frontier": 23
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 4,
+          "shadow_progress": 0.9565217391304348
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 288,
+          "active_expanded": 288,
+          "progress": 0.5869565217391305,
+          "frontier": 23
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 320,
+          "active_expanded": 320,
+          "progress": 0.6521739130434783,
+          "frontier": 23
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 352,
+          "active_expanded": 352,
+          "progress": 0.6739130434782609,
+          "frontier": 23
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 384,
+          "active_expanded": 384,
+          "progress": 0.7391304347826086,
+          "frontier": 23
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 416,
+          "active_expanded": 416,
+          "progress": 0.8260869565217391,
+          "frontier": 23
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 448,
+          "active_expanded": 448,
+          "progress": 0.9130434782608695,
+          "frontier": 23
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 464,
+          "active_expanded": 464,
+          "progress": 1.0,
+          "frontier": 23
+        }
+      ],
+      "reason": [
+        "goal reached by BFS after 464 expansions"
+      ]
+    },
+    {
+      "index": 36,
+      "instance": "grid_24x24_p0.20_unit_manhattan_s4057",
+      "initial": "DFS",
+      "selected": "DFS",
+      "found": true,
+      "expanded": 280,
+      "switches": 0,
+      "switch_cost_expansions": 0,
+      "effective_expanded": 280,
+      "decision_count": 7,
+      "decision_overhead_s": 0.00048797399995237356,
+      "oracle_best_policy": "Greedy",
+      "oracle_best_expanded": 51,
+      "static_initial_expanded": 281,
+      "regret_vs_oracle": 229,
+      "regret_vs_static_initial": -1,
+      "trajectory": [
+        {
+          "active": "DFS",
+          "expanded_total": 32,
+          "active_expanded": 32,
+          "progress": 0.5434782608695652,
+          "frontier": 35
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 64,
+          "active_expanded": 64,
+          "progress": 0.5434782608695652,
+          "frontier": 76
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.08695652173913043
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.17391304347826086
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 96,
+          "active_expanded": 96,
+          "progress": 0.8043478260869565,
+          "frontier": 94
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 128,
+          "active_expanded": 128,
+          "progress": 0.9565217391304348,
+          "frontier": 128
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 160,
+          "active_expanded": 160,
+          "progress": 0.9565217391304348,
+          "frontier": 142
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.13043478260869565
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.34782608695652173
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 192,
+          "active_expanded": 192,
+          "progress": 0.9565217391304348,
+          "frontier": 165
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.15217391304347827
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.5217391304347826
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 224,
+          "active_expanded": 224,
+          "progress": 0.9565217391304348,
+          "frontier": 167
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.1956521739130435
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.6086956521739131
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 256,
+          "active_expanded": 256,
+          "progress": 0.9565217391304348,
+          "frontier": 167
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.21739130434782608
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.782608695652174
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 280,
+          "active_expanded": 280,
+          "progress": 0.9565217391304348,
+          "frontier": 167
+        }
+      ],
+      "reason": [
+        "goal reached by DFS after 280 expansions"
+      ]
+    },
+    {
+      "index": 37,
+      "instance": "grid_24x24_p0.20_unit_manhattan_s4059",
+      "initial": "BFS",
+      "selected": "BFS",
+      "found": true,
+      "expanded": 477,
+      "switches": 0,
+      "switch_cost_expansions": 0,
+      "effective_expanded": 477,
+      "decision_count": 13,
+      "decision_overhead_s": 0.0005897060000279453,
+      "oracle_best_policy": "Greedy",
+      "oracle_best_expanded": 62,
+      "static_initial_expanded": 477,
+      "regret_vs_oracle": 415,
+      "regret_vs_static_initial": 0,
+      "trajectory": [
+        {
+          "active": "BFS",
+          "expanded_total": 32,
+          "active_expanded": 32,
+          "progress": 0.1956521739130435,
+          "frontier": 9
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 64,
+          "active_expanded": 64,
+          "progress": 0.2826086956521739,
+          "frontier": 13
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.17391304347826086
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 96,
+          "active_expanded": 96,
+          "progress": 0.32608695652173914,
+          "frontier": 16
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.34782608695652173
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 128,
+          "active_expanded": 128,
+          "progress": 0.3695652173913043,
+          "frontier": 17
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.5217391304347826
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 160,
+          "active_expanded": 160,
+          "progress": 0.43478260869565216,
+          "frontier": 17
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.6521739130434783
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 192,
+          "active_expanded": 192,
+          "progress": 0.4782608695652174,
+          "frontier": 18
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.5869565217391305
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 224,
+          "active_expanded": 224,
+          "progress": 0.5217391304347826,
+          "frontier": 21
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.717391304347826
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 256,
+          "active_expanded": 256,
+          "progress": 0.5652173913043478,
+          "frontier": 21
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.8913043478260869
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 288,
+          "active_expanded": 288,
+          "progress": 0.5869565217391305,
+          "frontier": 21
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 320,
+          "active_expanded": 320,
+          "progress": 0.6304347826086957,
+          "frontier": 21
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 352,
+          "active_expanded": 352,
+          "progress": 0.6739130434782609,
+          "frontier": 21
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 384,
+          "active_expanded": 384,
+          "progress": 0.717391304347826,
+          "frontier": 21
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 416,
+          "active_expanded": 416,
+          "progress": 0.782608695652174,
+          "frontier": 21
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 448,
+          "active_expanded": 448,
+          "progress": 0.8913043478260869,
+          "frontier": 21
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 477,
+          "active_expanded": 477,
+          "progress": 1.0,
+          "frontier": 21
+        }
+      ],
+      "reason": [
+        "goal reached by BFS after 477 expansions"
+      ]
+    },
+    {
+      "index": 38,
+      "instance": "grid_24x24_p0.20_unit_manhattan_s4043",
+      "initial": "DFS",
+      "selected": "DFS",
+      "found": true,
+      "expanded": 129,
+      "switches": 0,
+      "switch_cost_expansions": 0,
+      "effective_expanded": 129,
+      "decision_count": 3,
+      "decision_overhead_s": 0.00030889799995748035,
+      "oracle_best_policy": "Greedy",
+      "oracle_best_expanded": 48,
+      "static_initial_expanded": 130,
+      "regret_vs_oracle": 81,
+      "regret_vs_static_initial": -1,
+      "trajectory": [
+        {
+          "active": "DFS",
+          "expanded_total": 32,
+          "active_expanded": 32,
+          "progress": 0.3695652173913043,
+          "frontier": 35
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 64,
+          "active_expanded": 64,
+          "progress": 0.6521739130434783,
+          "frontier": 60
+        },
+        {
+          "active": "DFS",
+          "shadow": "BFS",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.08695652173913043
+        },
+        {
+          "active": "DFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.17391304347826086
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 96,
+          "active_expanded": 96,
+          "progress": 0.8260869565217391,
+          "frontier": 93
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 128,
+          "active_expanded": 128,
+          "progress": 1.0,
+          "frontier": 125
+        },
+        {
+          "active": "DFS",
+          "expanded_total": 129,
+          "active_expanded": 129,
+          "progress": 0.9347826086956522,
+          "frontier": 125
+        }
+      ],
+      "reason": [
+        "goal reached by DFS after 129 expansions"
+      ]
+    },
+    {
+      "index": 39,
+      "instance": "grid_24x24_p0.20_unit_manhattan_s4049",
+      "initial": "BFS",
+      "selected": "BFS",
+      "found": true,
+      "expanded": 484,
+      "switches": 0,
+      "switch_cost_expansions": 0,
+      "effective_expanded": 484,
+      "decision_count": 14,
+      "decision_overhead_s": 0.0005866410001544864,
+      "oracle_best_policy": "Greedy",
+      "oracle_best_expanded": 53,
+      "static_initial_expanded": 484,
+      "regret_vs_oracle": 431,
+      "regret_vs_static_initial": 0,
+      "trajectory": [
+        {
+          "active": "BFS",
+          "expanded_total": 32,
+          "active_expanded": 32,
+          "progress": 0.1956521739130435,
+          "frontier": 7
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 64,
+          "active_expanded": 64,
+          "progress": 0.2826086956521739,
+          "frontier": 12
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.17391304347826086
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 96,
+          "active_expanded": 96,
+          "progress": 0.32608695652173914,
+          "frontier": 15
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.34782608695652173
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 128,
+          "active_expanded": 128,
+          "progress": 0.391304347826087,
+          "frontier": 17
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.5217391304347826
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 160,
+          "active_expanded": 160,
+          "progress": 0.43478260869565216,
+          "frontier": 17
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.6086956521739131
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 192,
+          "active_expanded": 192,
+          "progress": 0.4782608695652174,
+          "frontier": 19
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.7391304347826086
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 224,
+          "active_expanded": 224,
+          "progress": 0.5217391304347826,
+          "frontier": 21
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 8,
+          "shadow_progress": 0.9130434782608695
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 256,
+          "active_expanded": 256,
+          "progress": 0.5652173913043478,
+          "frontier": 23
+        },
+        {
+          "active": "BFS",
+          "shadow": "Greedy",
+          "shadow_expanded": 5,
+          "shadow_progress": 0.9565217391304348
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 288,
+          "active_expanded": 288,
+          "progress": 0.5869565217391305,
+          "frontier": 23
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 320,
+          "active_expanded": 320,
+          "progress": 0.6304347826086957,
+          "frontier": 23
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 352,
+          "active_expanded": 352,
+          "progress": 0.6739130434782609,
+          "frontier": 23
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 384,
+          "active_expanded": 384,
+          "progress": 0.717391304347826,
+          "frontier": 23
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 416,
+          "active_expanded": 416,
+          "progress": 0.7608695652173914,
+          "frontier": 23
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 448,
+          "active_expanded": 448,
+          "progress": 0.8478260869565217,
+          "frontier": 23
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 480,
+          "active_expanded": 480,
+          "progress": 0.9782608695652174,
+          "frontier": 23
+        },
+        {
+          "active": "BFS",
+          "expanded_total": 484,
+          "active_expanded": 484,
+          "progress": 1.0,
+          "frontier": 23
+        }
+      ],
+      "reason": [
+        "goal reached by BFS after 484 expansions"
+      ]
+    }
+  ],
+  "mean_effective_expanded": 337.875,
+  "mean_oracle_expanded": 139.85,
+  "mean_static_initial_expanded": 338.375,
+  "mean_regret_vs_oracle": 198.025,
+  "mean_regret_vs_static": -0.5,
+  "switch_rate": 0,
+  "mean_switches": 0,
+  "integrity_note": "M7 uses only online trajectory information. It does not access unchosen baseline outcomes while making decisions. Oracle values are computed after the run strictly for evaluation."
+}

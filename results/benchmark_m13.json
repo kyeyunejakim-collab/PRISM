@@ -1,0 +1,235 @@
+{
+  "research_status": "experimental",
+  "milestone": "M13",
+  "hypothesis": "A hard computational budget can prevent metareasoning from consuming more work than it can plausibly save.",
+  "rows": [
+    {
+      "index": 30,
+      "instance": "grid_24x24_p0.20_unit_manhattan_s5100",
+      "chosen": "DFS",
+      "oracle_best": "Greedy",
+      "total_expanded": 173,
+      "search_expanded": 125,
+      "meta_expanded": 48,
+      "regret": 122,
+      "elapsed_s": 0.00016362299999173047
+    },
+    {
+      "index": 31,
+      "instance": "grid_24x24_p0.20_unit_manhattan_s5101",
+      "chosen": "Greedy",
+      "oracle_best": "Greedy",
+      "total_expanded": 99,
+      "search_expanded": 51,
+      "meta_expanded": 48,
+      "regret": 48,
+      "elapsed_s": 0.0001397880000126861
+    },
+    {
+      "index": 32,
+      "instance": "grid_24x24_p0.20_unit_manhattan_s5102",
+      "chosen": "DFS",
+      "oracle_best": "Greedy",
+      "total_expanded": 139,
+      "search_expanded": 91,
+      "meta_expanded": 48,
+      "regret": 92,
+      "elapsed_s": 0.00010883099997727186
+    },
+    {
+      "index": 33,
+      "instance": "grid_24x24_p0.20_unit_manhattan_s5103",
+      "chosen": "DFS",
+      "oracle_best": "Greedy",
+      "total_expanded": 260,
+      "search_expanded": 212,
+      "meta_expanded": 48,
+      "regret": 210,
+      "elapsed_s": 0.00017053300001634852
+    },
+    {
+      "index": 34,
+      "instance": "grid_24x24_p0.20_unit_manhattan_s5104",
+      "chosen": "DFS",
+      "oracle_best": "Greedy",
+      "total_expanded": 288,
+      "search_expanded": 240,
+      "meta_expanded": 48,
+      "regret": 233,
+      "elapsed_s": 0.0002446930000132852
+    },
+    {
+      "index": 35,
+      "instance": "grid_24x24_p0.20_unit_manhattan_s5105",
+      "chosen": "DFS",
+      "oracle_best": "Greedy",
+      "total_expanded": 266,
+      "search_expanded": 218,
+      "meta_expanded": 48,
+      "regret": 215,
+      "elapsed_s": 0.0001704629999608187
+    },
+    {
+      "index": 36,
+      "instance": "grid_24x24_p0.20_unit_manhattan_s5106",
+      "chosen": "DFS",
+      "oracle_best": "Greedy",
+      "total_expanded": 267,
+      "search_expanded": 219,
+      "meta_expanded": 48,
+      "regret": 210,
+      "elapsed_s": 0.0001782240000238744
+    },
+    {
+      "index": 37,
+      "instance": "grid_24x24_p0.20_unit_manhattan_s5107",
+      "chosen": "DFS",
+      "oracle_best": "Greedy",
+      "total_expanded": 362,
+      "search_expanded": 314,
+      "meta_expanded": 48,
+      "regret": 310,
+      "elapsed_s": 0.00029222399996342574
+    },
+    {
+      "index": 38,
+      "instance": "grid_24x24_p0.20_unit_manhattan_s5108",
+      "chosen": "DFS",
+      "oracle_best": "Greedy",
+      "total_expanded": 167,
+      "search_expanded": 119,
+      "meta_expanded": 48,
+      "regret": 112,
+      "elapsed_s": 0.00012936100000615625
+    },
+    {
+      "index": 39,
+      "instance": "grid_24x24_p0.20_unit_manhattan_s5109",
+      "chosen": "DFS",
+      "oracle_best": "Greedy",
+      "total_expanded": 208,
+      "search_expanded": 160,
+      "meta_expanded": 48,
+      "regret": 155,
+      "elapsed_s": 0.0001686599999857208
+    },
+    {
+      "index": 40,
+      "instance": "grid_24x24_p0.20_unit_zero_s6100",
+      "chosen": "DFS",
+      "oracle_best": "DFS",
+      "total_expanded": 254,
+      "search_expanded": 206,
+      "meta_expanded": 48,
+      "regret": 48,
+      "elapsed_s": 0.0001690510000003087
+    },
+    {
+      "index": 41,
+      "instance": "grid_24x24_p0.20_unit_zero_s6101",
+      "chosen": "DFS",
+      "oracle_best": "DFS",
+      "total_expanded": 151,
+      "search_expanded": 103,
+      "meta_expanded": 48,
+      "regret": 48,
+      "elapsed_s": 0.0005692149999845242
+    },
+    {
+      "index": 42,
+      "instance": "grid_24x24_p0.20_unit_zero_s6102",
+      "chosen": "DFS",
+      "oracle_best": "DFS",
+      "total_expanded": 241,
+      "search_expanded": 193,
+      "meta_expanded": 48,
+      "regret": 48,
+      "elapsed_s": 0.0002357600000095772
+    },
+    {
+      "index": 43,
+      "instance": "grid_24x24_p0.20_unit_zero_s6103",
+      "chosen": "DFS",
+      "oracle_best": "DFS",
+      "total_expanded": 156,
+      "search_expanded": 108,
+      "meta_expanded": 48,
+      "regret": 48,
+      "elapsed_s": 0.00013265699999465141
+    },
+    {
+      "index": 44,
+      "instance": "grid_24x24_p0.20_unit_zero_s6104",
+      "chosen": "DFS",
+      "oracle_best": "DFS",
+      "total_expanded": 196,
+      "search_expanded": 148,
+      "meta_expanded": 48,
+      "regret": 48,
+      "elapsed_s": 0.00015113399996380394
+    },
+    {
+      "index": 45,
+      "instance": "grid_24x24_p0.20_unit_zero_s6105",
+      "chosen": "DFS",
+      "oracle_best": "DFS",
+      "total_expanded": 338,
+      "search_expanded": 290,
+      "meta_expanded": 48,
+      "regret": 48,
+      "elapsed_s": 0.0002301719999877605
+    },
+    {
+      "index": 46,
+      "instance": "grid_24x24_p0.20_unit_zero_s6106",
+      "chosen": "DFS",
+      "oracle_best": "DFS",
+      "total_expanded": 199,
+      "search_expanded": 151,
+      "meta_expanded": 48,
+      "regret": 48,
+      "elapsed_s": 0.00014616700002534344
+    },
+    {
+      "index": 47,
+      "instance": "grid_24x24_p0.20_unit_zero_s6107",
+      "chosen": "DFS",
+      "oracle_best": "DFS",
+      "total_expanded": 221,
+      "search_expanded": 173,
+      "meta_expanded": 48,
+      "regret": 48,
+      "elapsed_s": 0.0002775410000026568
+    },
+    {
+      "index": 48,
+      "instance": "grid_24x24_p0.20_unit_zero_s6108",
+      "chosen": "DFS",
+      "oracle_best": "DFS",
+      "total_expanded": 423,
+      "search_expanded": 375,
+      "meta_expanded": 48,
+      "regret": 48,
+      "elapsed_s": 0.00022797899998749926
+    },
+    {
+      "index": 49,
+      "instance": "grid_24x24_p0.20_unit_zero_s6109",
+      "chosen": "DFS",
+      "oracle_best": "DFS",
+      "total_expanded": 302,
+      "search_expanded": 254,
+      "meta_expanded": 48,
+      "regret": 48,
+      "elapsed_s": 0.00019074299996191257
+    }
+  ],
+  "summary": {
+    "n": 20,
+    "mean_total_expanded": 235.5,
+    "mean_regret": 109.35,
+    "mean_meta_fraction": 0.23006869860408694,
+    "zero_regret_rate": 0
+  },
+  "integrity_note": "Oracle results are computed only after the budgeted decision for evaluation. Meta-search accounting includes pilot expansions."
+}
