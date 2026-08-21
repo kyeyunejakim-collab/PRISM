@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "probe_budget": 32,
+  "calibration_seed_range": [
+    700,
+    819
+  ],
+  "rules": [],
+  "principle": "unmatched cases fall back to exact A*"
+}

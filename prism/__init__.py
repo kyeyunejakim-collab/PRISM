@@ -1,3 +1,3 @@
-"""PRISM APEX research prototype."""
+"""PRISM evidence-first cost-aware search research framework."""
 
-__version__ = "0.1.0"
+__version__ = "1.0.0"
