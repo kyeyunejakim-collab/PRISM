@@ -1,0 +1,52 @@
+[
+  {
+    "rep": 0,
+    "take_rate": 0.0,
+    "exp_delta": 0,
+    "time_delta": 0.00018900845001098787,
+    "base_time": 0.010958432829984304,
+    "prism_time": 0.011147441279995292,
+    "base_exp": 1077.05,
+    "prism_exp": 1077.05
+  },
+  {
+    "rep": 1,
+    "take_rate": 0.17,
+    "exp_delta": -13.68,
+    "time_delta": 0.0005277786999840828,
+    "base_time": 0.012370703879996654,
+    "prism_time": 0.012898482579980736,
+    "base_exp": 1087.8,
+    "prism_exp": 1074.12
+  },
+  {
+    "rep": 2,
+    "take_rate": 0.0,
+    "exp_delta": 0,
+    "time_delta": -0.0013458857699697546,
+    "base_time": 0.010630899299972043,
+    "prism_time": 0.009285013530002289,
+    "base_exp": 1066.39,
+    "prism_exp": 1066.39
+  },
+  {
+    "rep": 3,
+    "take_rate": 0.64,
+    "exp_delta": -148.21,
+    "time_delta": -0.0022707830300123535,
+    "base_time": 0.013296075560001555,
+    "prism_time": 0.011025292529989201,
+    "base_exp": 1068.31,
+    "prism_exp": 920.1
+  },
+  {
+    "rep": 4,
+    "take_rate": 0.0,
+    "exp_delta": 0,
+    "time_delta": -0.004471941009987859,
+    "base_time": 0.014313085539988606,
+    "prism_time": 0.009841144530000748,
+    "base_exp": 1035.99,
+    "prism_exp": 1035.99
+  }
+]
