@@ -40,6 +40,6 @@ class SpeculativeBeamVerifier:
         if path is None:
             r,_=exact_astar_with_incumbent(inst,float('inf')); r.elapsed_s+=pt
             return r,BeamProposalStats(False,float('inf'),pt,pex,0)
-        r,pruned=exact_astar_with_incumbent(inst,cost); r.elapsed_s+=pt
+        r,pruned=exact_astar_with_incumbent(inst,cost,path); r.elapsed_s+=pt
         r.metadata.update({'controller':'PRISM-M20','proposal_cost':cost,'proposal_time_s':pt,'proposal_expanded':pex,'pruned_by_incumbent':pruned})
         return r,BeamProposalStats(True,cost,pt,pex,pruned)

@@ -28,7 +28,7 @@ class SelfFinancingIncumbent:
         if inst.objective!='shortest_path' or not inst.heuristic_admissible or not inst.unit_cost:
             r,_=exact_astar_with_incumbent(inst,float('inf'))
             return r,M33Stats(False,float('inf'),0,0.0,0,'contract-not-eligible')
-        t0=perf_counter(); cur=inst.start; seen={cur}; cost=0.0; steps=0; current_h=inst.h(cur,inst.goal)
+        t0=perf_counter(); cur=inst.start; seen={cur}; proposal_path=[cur]; cost=0.0; steps=0; current_h=inst.h(cur,inst.goal)
         while cur!=inst.goal:
             choices=[]
             for v,w in inst.neighbors(cur):
@@ -43,9 +43,9 @@ class SelfFinancingIncumbent:
                 r.metadata.update({'controller':self.name,'proposal_time_s':ptime,'abstain_reason':'no-strict-descent'})
                 return r,M33Stats(False,float('inf'),steps,ptime,0,'no-strict-descent')
             hv,nxt=min(choices,key=lambda x:(x[0],x[1]))
-            cur=nxt; seen.add(cur); cost+=1.0; steps+=1; current_h=hv
+            cur=nxt; seen.add(cur); proposal_path.append(cur); cost+=1.0; steps+=1; current_h=hv
         ptime=perf_counter()-t0
-        r,pruned=exact_astar_with_incumbent(inst,cost)
+        r,pruned=exact_astar_with_incumbent(inst,cost,proposal_path)
         r.elapsed_s += ptime
         r.metadata.update({'controller':self.name,'proposal_cost':cost,'proposal_time_s':ptime,'pruned_by_incumbent':pruned})
         return r,M33Stats(True,cost,steps,ptime,pruned,'reached-goal')

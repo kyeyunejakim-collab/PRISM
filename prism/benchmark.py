@@ -17,6 +17,7 @@ class GraphInstance:
     heuristic_admissible: bool = True
     unit_cost: bool = True
     domain: str = "grid"
+    coordinates: dict[int, tuple[int, int]] | None = None
 
     def neighbors(self, node: int) -> Iterable[tuple[int, float]]:
         return self.adjacency.get(node, ())
@@ -58,7 +59,12 @@ def _grid(width: int, height: int, wall_probability: float, seed: int, weight_mo
     else:
         h={ids[(x,y)]:float(2*(abs(x-goal_xy[0])+abs(y-goal_xy[1]))) for x,y in open_cells}
         admissible=False
-    return GraphInstance(f"grid_{width}x{height}_p{wall_probability:.2f}_{weight_mode}_{heuristic_mode}_s{seed}", {k:tuple(v) for k,v in adj.items()}, start_id, goal_id, h, "shortest_path", admissible, weight_mode=="unit", "grid")
+    return GraphInstance(
+        f"grid_{width}x{height}_p{wall_probability:.2f}_{weight_mode}_{heuristic_mode}_s{seed}",
+        {k:tuple(v) for k,v in adj.items()},
+        start_id, goal_id, h, "shortest_path", admissible, weight_mode=="unit", "grid",
+        {i: c for c, i in ids.items()}
+    )
 
 
 def grid_instance(width:int,height:int,wall_probability:float,seed:int)->GraphInstance:
@@ -80,10 +86,10 @@ def heterogeneous_suite(instances_per_family:int=12, seed:int=42)->list[GraphIns
     # legitimate rather than incorrectly applying shortest-path assumptions.
     for i in range(instances_per_family):
         inst=_grid(24,24,0.20,seed+4000+i,"unit","manhattan")
-        out.append(GraphInstance(inst.name.replace("shortest", "first"), inst.adjacency, inst.start, inst.goal, inst.heuristic, "first_solution", False, inst.unit_cost, "grid"))
+        out.append(GraphInstance(inst.name.replace("shortest", "first"), inst.adjacency, inst.start, inst.goal, inst.heuristic, "first_solution", False, inst.unit_cost, "grid", inst.coordinates))
     for i in range(instances_per_family):
         inst=_grid(24,24,0.20,seed+5000+i,"unit","zero")
-        out.append(GraphInstance(inst.name.replace("shortest", "first"), inst.adjacency, inst.start, inst.goal, inst.heuristic, "first_solution", False, inst.unit_cost, "grid"))
+        out.append(GraphInstance(inst.name.replace("shortest", "first"), inst.adjacency, inst.start, inst.goal, inst.heuristic, "first_solution", False, inst.unit_cost, "grid", inst.coordinates))
     return out
 
 

@@ -1,20 +1,52 @@
-# Deployment
+# PRISM — Direct Cloudflare Deployment
 
-## Local
+## Why the original live buttons failed
 
-```bash
+The repository's original `frontend/app.js` called `/api/run`, but the static frontend did not contain that API. The Python endpoint lived in `scripts/server.py`, which works locally but cannot execute inside a static Cloudflare Pages deployment.
+
+The release now includes a Cloudflare Worker entrypoint (`worker.js`) plus the same hosted API logic under `/api/run`. Static files are served from `frontend/`.
+
+## Direct deployment
+
+From the repository root:
+
+```powershell
+npx.cmd wrangler@latest login
+npx.cmd wrangler@latest deploy
+```
+
+The configured Worker name is `prism`, matching the existing `prism.kyeyunejakim.workers.dev` service.
+
+After deployment, open the Worker URL and test:
+
+- RUN PRISM
+- STEP TRACE
+- RESET
+- PROFESSOR MODE
+- all CHALLENGE buttons
+- navigation anchors
+
+## Local research engine
+
+The Python research engine remains the scientific source of truth:
+
+```powershell
+python -m pytest -q
 python scripts/server.py
 ```
 
-The browser experience is served on port 8000 and calls the same Python research engine through `/api/run`.
+The hosted Worker is a presentation port of the research contract. It must not be used to manufacture benchmark claims.
 
-## Container
+## Deployment architecture
 
-```bash
-docker build -t prism-apex .
-docker run --rm -p 8000:8000 prism-apex
+```text
+Browser
+   │
+   ▼
+Cloudflare Worker: prism
+   ├── /api/run  → hosted PRISM/M33 demo logic
+   └── /         → frontend/ static assets
+                         │
+                         ▼
+                    Run / Step / Reset
 ```
-
-Then open `http://127.0.0.1:8000`.
-
-The frontend itself is static and can also be hosted by a static web server, but the live **Run PRISM** experience requires the Python API service.

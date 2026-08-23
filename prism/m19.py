@@ -36,7 +36,7 @@ class LocalSpeculativeIncumbent:
         if cur!=inst.goal:
             r,_=exact_astar_with_incumbent(inst,float('inf'))
             r.metadata['controller']='PRISM-M19'; return r,LocalProposalStats(False,float('inf'),len(path),ptime,0)
-        r,pruned=exact_astar_with_incumbent(inst,cost)
+        r,pruned=exact_astar_with_incumbent(inst,cost,path)
         r.elapsed_s += ptime
         r.metadata.update({'controller':'PRISM-M19','proposal_cost':cost,'proposal_time_s':ptime,'pruned_by_incumbent':pruned})
         return r,LocalProposalStats(True,cost,len(path)-1,ptime,pruned)
