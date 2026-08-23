@@ -31,7 +31,7 @@ class Handler(BaseHTTPRequestHandler):
                 return path
             if activated:
                 actual_path=proposal_path()
-                trace=[{'x':n%24,'y':n//24,'state':'path','neighbors':[[v%24,v//24] for v,_ in inst.neighbors(n)]} for n in actual_path]
+                trace=[{'x':inst.coordinates[n][0],'y':inst.coordinates[n][1],'state':'path','neighbors':[list(inst.coordinates[v]) for v,_ in inst.neighbors(n)]} for n in actual_path]
             else:
                 import heapq
                 heap=[(inst.h(inst.start,inst.goal),0,inst.start)]; g={inst.start:0}; seen=set(); trace=[]; parent={}; counter=0
@@ -39,7 +39,7 @@ class Handler(BaseHTTPRequestHandler):
                     f,cc,u=heapq.heappop(heap)
                     if cc!=g.get(u): continue
                     if u in seen: continue
-                    seen.add(u); trace.append({'x':u%24,'y':u//24,'state':'expanded','neighbors':[[v%24,v//24] for v,_ in inst.neighbors(u)]})
+                    seen.add(u); trace.append({'x':inst.coordinates[u][0],'y':inst.coordinates[u][1],'state':'expanded','neighbors':[[v%24,v//24] for v,_ in inst.neighbors(u)]})
                     if u==inst.goal: break
                     for v,w in inst.neighbors(u):
                         ng=cc+w
@@ -50,7 +50,7 @@ class Handler(BaseHTTPRequestHandler):
                     cur=inst.goal; actual_path=[cur]
                     while cur!=inst.start: cur=parent[cur]; actual_path.append(cur)
                     actual_path.reverse()
-            path=[[n%24,n//24] for n in actual_path]
+            path=[list(inst.coordinates[n]) for n in actual_path]
             self.send_json({'decision':'ACTIVATE M33' if activated else 'ABSTAIN','activated':activated,'runtime_ms':runtime,'expanded':r.expanded,'cost':r.cost,'regret_pct':regret,'reason':('Strict heuristic descent reached the goal; exact verification preserved the incumbent.' if activated else 'No complete strict-descent proposal; exact search retained the contract.'),'width':24,'height':24,'trace':trace,'path':path}); return
         path=(FRONT/(u.path.lstrip('/') or 'index.html')).resolve()
         if not str(path).startswith(str(FRONT.resolve())) or not path.exists() or path.is_dir(): self.send_error(404); return
