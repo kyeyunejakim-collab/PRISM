@@ -56,3 +56,7 @@ used as proof of algorithmic superiority.
 PRISM does not claim universal speedups, universal algorithm superiority,
 AGI, or a proven general predictor. Failed experiments and retired claims are
 part of the result.
+
+## Hosted demo
+
+The Cloudflare release uses `worker.js` with `wrangler.jsonc` to serve the frontend and a hosted `/api/run` demonstration endpoint. Deploy directly with `npx.cmd wrangler@latest deploy`. The hosted demo is presentation infrastructure; the Python engine and stored benchmark evidence remain the scientific source of truth.

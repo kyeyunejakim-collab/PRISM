@@ -2,8 +2,9 @@
 
 1. Install Python 3.10+.
 2. Run `python -m pytest -q`.
-3. Run `python scripts/server.py` and open `http://127.0.0.1:8000`.
-4. Click **Run PRISM** to execute a real grid search through the local API.
+3. For the hosted demo, deploy with `npx.cmd wrangler@latest deploy`; the Worker serves both the static frontend and `/api/run`.
+4. For local research, run `python scripts/server.py` and open `http://127.0.0.1:8000`.
+5. Click **Run PRISM** to execute a real grid search through the local API or hosted demonstration endpoint.
 5. Open **Research** to inspect the M33 history and controlled revalidation.
 6. Open **Evidence** to see stored experimental results.
 7. Use **Challenge** to change obstacle density and observe activation/abstention.
